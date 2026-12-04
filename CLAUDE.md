@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project state
 
-Football Atlas is an open source project to map world football (clubs, stadiums, leagues and their geography). It is at **Phase 0 (foundation)**: there is no source code, no dependencies, no build, lint or test setup yet. The map has not been implemented. Do not invent commands; add them here once they exist.
+Atlas do Futebol is an open source project to map world football (clubs, stadiums, leagues and their geography). It is at **Phase 0 (foundation)**: there is no source code, no dependencies, no build, lint or test setup yet. The map has not been implemented. Do not invent commands; add them here once they exist.
+
+The project name is **Atlas do Futebol** (repo `lucasfmgil/atlas-do-futebol`). Keep the name in Portuguese — never translate it to English.
 
 The user communicates in Portuguese (pt-BR); project documents are written in Portuguese.
 

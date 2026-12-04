@@ -1,4 +1,4 @@
-# Football Atlas
+# Atlas do Futebol
 
 Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e sua geografia.
 
