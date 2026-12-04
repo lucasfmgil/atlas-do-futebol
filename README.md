@@ -20,6 +20,16 @@ Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e su
 - [ARCHITECTURE.md](ARCHITECTURE.md) — decisões técnicas
 - [TASKS.md](TASKS.md) — tarefas em andamento
 
+## Como usar
+
+Extrair os dados do Wikidata (clubes do Brasil, Séries A–D):
+
+```powershell
+python src/extrair_wikidata.py
+```
+
+Gera `data/raw/wikidata_clubes_br.json` e os CSVs em `data/processed/` (`clubes.csv`, `estadios.csv`, `ligas.csv`).
+
 ## Requisitos
 
 - Git
@@ -30,4 +40,4 @@ Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e su
 ## Licença
 
 - **Código:** [MIT](LICENSE).
-- **Dados** (`data/`): a definir na fase 1, conforme as fontes usadas (CC BY 4.0 ou ODbL).
+- **Dados** (`data/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR). Fonte principal: [Wikidata](https://www.wikidata.org) (CC0).

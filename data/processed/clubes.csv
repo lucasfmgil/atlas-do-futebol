@@ -1,0 +1,153 @@
+qid,nome,fundacao,sede_qid,sede,estadio_qid,outros_estadios_qid,ligas_qid
+Q287129,ABC Futebol Clube,1915,Q131620,Natal,Q9296368,,Q2037826
+Q2306468,Agremiação Sportiva Arapiraquense,1952,Q626175,Arapiraca,Q9255376,,Q610175
+Q2621772,América Futebol Clube,1939,Q40236,Manaus,Q641527,,Q2037826
+Q338285,América Futebol Clube,1912,Q42800,Belo Horizonte,Q909851,,Q610175
+Q482262,América Futebol Clube (Rio Grande do Norte),1915,Q131620,Natal,Q6723359,,Q931513
+Q2857911,Anápolis Futebol Clube,1946,Q223422,Anápolis,Q5402063,,Q206813
+Q2621796,Araguaína Futebol e Regatas,1997,Q625279,Araguaína,Q10277100,,Q931513
+Q2662962,Associação Atlética Anapolina,1948,Q223422,Anápolis,Q5402063,,Q931513
+Q2337706,Associação Atlética Aparecidense,1985,Q459711,Aparecida de Goiânia,Q10276754,,Q931513
+Q2868220,Associação Atlética Colatina,1978,Q933380,Colatina,Q9255419,,Q2037826
+Q2868223,Associação Atlética Coruripe,2003,Q1796426,Coruripe,,,Q931513
+Q286409,Associação Atlética Internacional (Limeira),1913,Q841241,Limeira,Q10277121,,Q931513
+Q2868225,Associação Atlética Luziânia,1995,Q956017,Luziânia,Q5402187,,Q931513
+Q219120,Associação Atlética Ponte Preta,1900,Q171617,Campinas,Q691270,,Q2037826
+Q2341011,Associação Atlética Portuguesa,1924,Q8678,Rio de Janeiro,Q3495715,,Q931513
+Q2536715,Associação Chapecoense de Futebol,1973,Q817387,Chapecó,Q14928349,,Q610175
+Q2338150,Associação Cultural Esporte Clube Baraúnas,1960,Q694845,Mossoró,Q9255325,,Q2037826
+Q3277738,Associação Desportiva Bahia de Feira,1937,Q194343,Feira de Santana,Q56350603,,Q931513
+Q739701,Associação Desportiva Confiança,1936,Q170578,Aracaju,Q4405503,,Q931513
+Q2735045,Associação Desportiva Ferroviária Vale do Rio Doce,1963,Q841222,Cariacica,Q5402028,,Q931513
+Q1028545,Associação Desportiva Recreativa Cultural Icasa,1963,Q817227,Juazeiro do Norte,Q5402099,,Q610175
+Q2868258,Associação Olímpica de Itabaiana,1938,Q1784050,Itabaiana,Q9255525,,Q931513
+Q204675,Associação Portuguesa de Desportos,1920,Q174,São Paulo,Q1343230,,Q931513
+Q2869503,Atlético Acreano,1952,Q171612,Rio Branco,Q5402069,,Q931513
+Q198034,Atlético Clube Goianiense,1937,Q83189,Goiânia,Q4347293,Q924172,Q206813
+Q374069,Avaí Futebol Clube,1923,Q132997,Florianópolis,Q1370775,,Q610175
+Q788363,Bangu Atlético Clube,1904,Q8678,Rio de Janeiro,Q5402090,,Q931513
+Q919695,Boa Esporte Clube,1947,Q983524,Varginha,Q6814167,,Q610175
+Q2656570,Boavista Sport Club,1961,Q653716,Saquarema,Q18476094,,Q931513
+Q4491907,Bosque Formosa Esporte Clube,1978,Q1003392,Formosa,Q10276873,,Q931513
+Q80958,Botafogo de Futebol e Regatas,1904,Q8678,Rio de Janeiro,Q17489,,Q206813
+Q2332493,Botafogo Futebol Clube,1918,Q188892,Ribeirão Preto,Q5402167,,Q610175
+Q2911646,Botafogo Futebol Clube,1931,Q167436,João Pessoa,Q4733759,,Q2037826
+Q522566,Brasiliense Futebol Clube,2000,Q734609,Taguatinga,Q8144188,,Q2037826
+Q2621788,Brasília Futebol Clube,1975,Q2844,Brasília,Q336088,,Q931513
+Q2663005,Brusque Futebol Clube,1987,Q329488,Brusque,Q9255182,,Q931513
+Q2565650,Camaçari Futebol Clube,1968,Q1136204,Camaçari,Q9255195,,Q931513
+Q1031192,Campinense Clube,1915,Q193016,Campina Grande,Q975748,,Q2037826
+Q1052219,Ceará Sporting Club,1914,Q43463,Fortaleza,Q10277413,,Q206813
+Q612015,Ceilândia Esporte Clube,1979,Q1002818,Ceilândia,Q9255342,,Q931513
+Q2506734,Central Sport Club,1919,Q622830,Caruaru,Q9255334,,Q931513
+Q2946171,Centro de Ensino Unificado de Brasília Esporte Clube,1968,Q2844,Brasília,Q18476082,,Q206813
+Q2598805,Centro Educativo Recreativo Associação Atlética São Mateus,1963,Q1763574,São Mateus,Q10277125,,Q931513
+Q928885,Centro Sportivo Alagoano,1913,Q168888,Maceió,Q5402169,Q4347592,Q931513
+Q1768564,Cerâmica Atlético Clube,1950,Q694822,Gravataí,Q10276783,,Q931513
+Q617367,Cianorte Futebol Clube,2002,Q1803580,Cianorte,Q9255442,,Q931513
+Q506832,Club Athletico Paranaense,1924,Q4361,Curitiba,Q606803,,Q206813
+Q5014111,Club de Regatas Vasco da Gama,1898,Q8678,Rio de Janeiro,Q721419,,Q206813
+Q2067050,Clube Atlético Cristal,1969,Q180215,Macapá,Q9255264,,Q931513
+Q768225,Clube Atlético do Porto,1983,Q622830,Caruaru,Q48855163,,Q931513
+Q9778920,Clube Atlético Itapemirim,1965,Q1806710,Itapemirim,Q19710336,,Q931513
+Q2565662,Clube Atlético Metropolitano,2002,Q155557,Blumenau,Q10277149,,Q931513
+Q270995,Clube Atlético Mineiro,1908,Q42800,Belo Horizonte,Q97177489,Q909851;Q910370,Q206813
+Q5136486,Clube Atlético Penapolense,1944,Q986508,Penápolis,Q10277296,,Q931513
+Q1024264,Clube de Regatas Brasil,1912,Q168888,Maceió,Q5402169,,Q610175
+Q17479,Clube de Regatas do Flamengo,1895,Q8678,Rio de Janeiro,Q155174,,Q206813
+Q768249,Clube Desportivo Sete de Setembro,1994,Q651874,Dourados,Q5302299,,Q931513
+Q2552872,Clube do Remo,1905,Q12829733,Belém,Q4841281,,Q206813;Q610175
+Q2669554,Clube Esportivo Nova Esperança,1999,Q168929,Campo Grande,Q16493439,,Q931513
+Q48855349,Clube Esportivo Operário Várzea-Grandense,1949,Q983884,Várzea Grande,Q641448,,Q931513
+Q73971,Clube Náutico Capibaribe,1901,Q48344,Recife,Q640421,,Q206813
+Q2980357,Clube Náutico Marcílio Dias,1919,Q842713,Itajaí,Q10276881,,Q931513
+Q2663386,Clube Recreativo e Atlético Catalano,1931,Q35135,Catalão,Q9255254,,Q931513
+Q2984092,Colo Colo de Futebol e Regatas,1948,Q373705,Ilhéus,Q9255494,,Q2037826
+Q2501397,Comercial Atlético Clube,1945,Q2105005,Campo Maior,Q10276872,,Q931513
+Q5170017,Cordino Esporte Clube,2010,Q1807301,Barra do Corda,,,Q931513
+Q478317,Coritiba Foot Ball Club,1909,Q4361,Curitiba,Q1327235,,Q610175
+Q598834,Criciúma Esporte Clube,1947,Q1439157,Criciúma,Q219506,,Q206813
+Q188277,Cruzeiro Esporte Clube,1921,Q42800,Belo Horizonte,Q910370,,Q206813
+Q2945011,Cuiabá Esporte Clube,2001,Q170762,Cuiabá,Q641448,,Q610175
+Q1029050,Duque de Caxias Futebol Clube,1989,Q193021,Duque de Caxias,Q5402161,,Q2037826
+Q198032,Esporte Clube Bahia,1931,Q36947,Salvador,Q6499360,,Q206813
+Q2668486,Esporte Clube Flamengo,1937,Q165341,Teresina,Q9255268,,Q931513
+Q3058500,Esporte Clube Internacional de Lages,1949,Q762009,Lages,Q10277484,,Q931513
+Q910453,Esporte Clube Juventude,1913,Q110017,Caxias do Sul,Q3311998,,Q206813
+Q762353,Esporte Clube Novo Hamburgo,1911,Q321331,Novo Hamburgo,Q10277543,,Q931513
+Q1274296,Esporte Clube Santo André,1967,Q191652,Santo André,Q3030847,,Q931513
+Q2986008,Esporte Clube São Bento,1913,Q188901,Sorocaba,Q5402120,,Q2037826
+Q2508225,Esporte Clube São José,1913,Q40269,Porto Alegre,Q9255514,,Q931513
+Q274465,Esporte Clube Vitória,1899,Q36947,Salvador,Q176157,,Q206813
+Q2667793,Ferroviário Atlético Clube,1933,Q43463,Fortaleza,Q9255227,,Q2037826
+Q218334,Figueirense Futebol Clube,1921,Q132997,Florianópolis,Q1370730,,Q2037826
+Q2667700,Fluminense de Feira Futebol Clube,1941,Q194343,Feira de Santana,Q5402061,,Q931513
+Q80987,Fluminense Football Club,1902,Q8678,Rio de Janeiro,Q155174,,Q206813
+Q188841,Fortaleza Esporte Clube,1918,Q43463,Fortaleza,Q958185,,Q206813
+Q18480811,Globo Futebol Clube,2012,Q1759622,Ceará-Mirim,Q18476135,,Q2037826
+Q816779,Goiás Esporte Clube,1943,Q83189,Goiânia,Q924172,,Q206813
+Q1534448,Goiânia Esporte Clube,1938,Q83189,Goiânia,Q5402144,,Q206813
+Q1474977,Grêmio Esportivo Brasil,1911,Q109188,Pelotas,Q5401982,,Q610175
+Q221695,Grêmio Foot-Ball Porto Alegrense,1903,Q40269,Porto Alegre,Q655753,,Q206813
+Q3118770,Guarani Esporte Clube (Ceará),1941,Q817227,Juazeiro do Norte,Q5402099,,Q931513
+Q1133475,Guarani Futebol Clube,1911,Q171617,Campinas,Q2670268,,Q610175
+Q2565016,Guarany Sporting Club,1938,Q1815899,Sobral,Q958185,,Q2037826
+Q2590133,Guaratinguetá Futebol Ltda.,1998,Q905157,Guaratinguetá,Q5402111,,Q610175
+Q1675356,Itumbiara Esporte Clube,1970,Q193350,Itumbiara,Q9296890,,Q931513
+Q2035444,Joinville Esporte Clube,1976,Q156819,Joinville,Q4788896,,Q931513
+Q1768322,JV Lideral Futebol Clube,2005,Q504755,Imperatriz,Q10277496,,Q931513
+Q1633430,Londrina Esporte Clube,1956,Q192387,Londrina,Q143064,,Q610175
+Q1029032,Luverdense Esporte Clube,2004,Q2012618,Lucas do Rio Verde,Q10277269,,Q2037826
+Q1581586,Madureira Esporte Clube,1914,Q8678,Rio de Janeiro,Q5402005,,Q2037826
+Q3287448,Maranhão Atlético Clube,1932,Q28441,São Luís,Q1309033,,Q931513
+Q1906646,Marília Atlético Clube,1942,Q737660,Marília,Q5401978,,Q931513
+Q2622870,Mirassol Futebol Clube,1925,Q648757,Mirassol,Q10277233,,Q931513
+Q2552673,Mixto Esporte Clube,1934,Q170762,Cuiabá,Q510575,,Q931513
+Q2419887,Mogi Mirim Esporte Clube,1932,Q600310,Mogi Mirim,Q3206405,,Q2037826
+Q2663087,Moto Club de São Luís,1937,Q28441,São Luís,Q1309033,,Q931513
+Q3334769,Nacional Fast Clube,1930,Q40236,Manaus,Q5402046,,Q931513
+Q966183,Oeste Futebol Clube,1921,Q745307,Itápolis,Q10277348,,Q2037826
+Q142174352,Olímpia Esporte Clube,,Q28441,São Luís,,,Q610175
+Q2580083,Operário Ferroviário Esporte Clube,1912,Q242906,Ponta Grossa,Q9255258,,Q931513
+Q838534,Paraná Clube,1989,Q4361,Curitiba,Q1370663,,Q610175
+Q1508285,Paysandu Sport Club,1914,Q12829733,Belém,Q9255328,,Q610175
+Q4348411,Penarol Atlético Clube,1947,Q1750426,Itacoatiara,,,Q931513
+Q3028773,Plácido de Castro Futebol Club,1979,Q964075,Plácido de Castro,Q10277229,,Q931513
+Q25431383,Real Desportivo Ariquemes Futebol Clube,2011,Q1646975,Ariquemes,Q10276971,,Q931513
+Q541744,Red Bull Bragantino,1928,Q897232,Bragança Paulista,Q5402133,,Q206813
+Q2508289,Rio Branco Atlético Clube,1913,Q168376,Vitória,Q5402068,,Q931513
+Q2587703,Rio Branco Football Club,1919,Q171612,Rio Branco,Q4347035,,Q2037826
+Q3458836,River Atlético Clube,1946,Q165341,Teresina,Q9255268,,Q931513
+Q25430908,Rondoniense Social Clube,2010,Q172512,Porto Velho,Q5401951,,Q931513
+Q2659531,Salgueiro Atlético Clube,1972,Q2102772,Salgueiro,Q5402013,,Q2037826
+Q2453706,Sampaio Corrêa Futebol Clube,1923,Q28441,São Luís,Q1309033,,Q610175
+Q7410079,Sampaio Corrêa Futebol e Esporte,2006,Q653716,Saquarema,Q18476130,,Q931513
+Q10367756,Santa Catarina Clube,,Q1784001,Rio do Sul,,,Q931513
+Q508440,Santa Cruz Futebol Clube,1914,Q48344,Recife,Q741064,,Q931513
+Q80955,Santos Futebol Clube,1912,Q81882,Santos,Q741755,,Q206813
+Q9210971,Sociedade Desportiva Juazeirense,2006,Q753044,Juazeiro,Q9255146,,Q931513
+Q1703589,Sociedade Esportiva e Recreativa Caxias do Sul,1935,Q110017,Caxias do Sul,Q5402002,,Q2037826
+Q80964,Sociedade Esportiva Palmeiras,1914,Q174,São Paulo,Q4788902,,Q206813
+Q2565917,Sociedade Esportiva Vila Aurora,1964,Q983714,Rondonópolis,Q9255385,,Q931513
+Q3487445,Sociedade Imperatriz de Desportos,1962,Q504755,Imperatriz,Q9255395,,Q931513
+Q2536648,Sport Club Corinthians Paranaense,1994,Q4361,Curitiba,Q10277012,,Q931513
+Q35933,Sport Club Corinthians Paulista,1910,Q174,São Paulo,Q1362236,,Q206813
+Q219098,Sport Club do Recife,1905,Q48344,Recife,Q1370676,,Q206813
+Q80845,Sport Club Internacional,1909,Q40269,Porto Alegre,Q1050224,,Q206813
+Q4407859,Sport Club Santa Cruz,2003,Q1854793,Santa Cruz,Q10276998,,Q931513
+Q10375664,São Francisco Futebol Clube (Santarém),1929,Q659450,Santarém,Q5402052,,Q931513
+Q38568,São Paulo Futebol Clube,1930,Q174,São Paulo,Q821761,,Q206813
+Q2622502,São Raimundo Esporte Clube,1944,Q659450,Santarém,Q5402052,,Q931513
+Q7811956,Tocantinópolis Esporte Clube,1989,Q587927,Tocantinópolis,Q9255315,,Q931513
+Q2588630,Trem Desportivo Clube,1947,Q180215,Macapá,Q8069681,,Q931513
+Q1387757,Treze Futebol Clube,1925,Q193016,Campina Grande,Q4347312,,Q2037826
+Q3174125,Tuna Luso Brasileira,1903,Q12829733,Belém,Q4347558,,Q931513
+Q1029041,Tupi Football Club,1912,Q193019,Juiz de Fora,Q5402116,,Q2037826
+Q1857213,Uberlândia Esporte Clube,1922,Q194328,Uberlândia,Q1370705,,Q206813
+Q3551886,União Esporte Clube,1973,Q983714,Rondonópolis,Q9255385,,Q931513
+Q1513287,Vila Nova Futebol Clube,1943,Q83189,Goiânia,Q924172,,Q2037826
+Q687712,Villa Nova Atlético Clube,1908,Q1642662,Nova Lima,Q5402000,,Q610175
+Q1581559,Vitória Futebol Clube,1912,Q168376,Vitória,Q9255536,,Q931513
+Q2553450,Volta Redonda Futebol Clube,1976,Q276176,Volta Redonda,Q1370657,,Q610175
+Q674632,Ypiranga Futebol Clube,1924,Q642088,Erechim,Q5402140,,Q2037826
+Q2493830,Águia de Marabá Futebol Clube,1982,Q509818,Marabá,Q9255477,,Q931513
