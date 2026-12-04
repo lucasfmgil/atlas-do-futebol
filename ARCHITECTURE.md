@@ -5,6 +5,8 @@
 ## Visão geral
 
 ```
+data/curadoria/ (lista conferida com a CBF: clube, série, QID)
+                          │
 Wikidata (SPARQL) ──► data/raw/ (JSON original)
                           │
                   src/ (processamento)
@@ -28,11 +30,13 @@ Wikidata (SPARQL) ──► data/raw/ (JSON original)
 | Licença do código | MIT (`LICENSE`)  |
 | Licença dos dados | CC BY 4.0 (`data/`) |
 | Escopo inicial    | Brasil, Séries A–D |
+| Série atual de cada clube | Lista de curadoria por temporada (`data/curadoria/divisoes_<ano>.csv`), conferida com as tabelas da CBF |
 
 ## Fontes de dados
 
 | Fonte | Licença | Uso |
 |---|---|---|
+| CBF (tabelas de classificação) | Fatos públicos (lista de participantes) | Quais clubes disputam cada série na temporada |
 | Wikidata | CC0 | Principal: clubes, estádios, coordenadas, ligas |
 | OpenStreetMap | ODbL | Opcional, futuro (contorno de estádios). Dados derivados ficam sob ODbL |
 | openfootball | CC0 | Opcional, futuro (resultados) |
@@ -41,7 +45,8 @@ Wikidata (SPARQL) ──► data/raw/ (JSON original)
 
 ## Limitações conhecidas
 
-- No Wikidata, a liga do clube (`P118`) mistura ligas atuais e passadas, sem data. Ex.: a Série A aparece com ~30 clubes. A divisão atual precisa de limpeza ou de curadoria manual.
+- No Wikidata, a liga do clube (`P118`) mistura ligas atuais e passadas, sem data (só 4 de 171 ligações têm data). Os itens das temporadas (ex.: "Série A de 2026") existem, mas não listam participantes. Por isso a série atual vem da curadoria.
+- 4 clubes da Série D de 2026 não têm item no Wikidata; 15 não têm estádio atual; 10 estádios não têm coordenadas.
 
 ## Convenções
 

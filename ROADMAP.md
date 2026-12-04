@@ -12,7 +12,7 @@
 - [x] Definir formato: CSV em `data/processed/`, GeoJSON gerado em `output/`
 - [x] Definir licença dos dados: CC BY 4.0
 - [x] Script de extração do Wikidata (Brasil, Séries A–D)
-- [ ] Limpeza: divisão atual de cada clube
+- [x] Divisão atual de cada clube (curadoria 2026, conferida com a CBF)
 - [ ] Revisão manual dos dados do Brasil
 
 ## Fase 2 — Primeiro mapa

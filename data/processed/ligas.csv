@@ -1,5 +1,5 @@
-qid,nome
-Q206813,Campeonato Brasileiro Série A
-Q610175,Campeonato Brasileiro Série B
-Q2037826,Campeonato Brasileiro Série C
-Q931513,Campeonato Brasileiro Série D
+serie,qid,nome
+A,Q206813,Campeonato Brasileiro Série A
+B,Q610175,Campeonato Brasileiro Série B
+C,Q2037826,Campeonato Brasileiro Série C
+D,Q931513,Campeonato Brasileiro Série D

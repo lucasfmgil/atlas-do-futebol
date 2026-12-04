@@ -13,16 +13,19 @@ The user communicates in Portuguese (pt-BR); project documents are written in Po
 ## Commands
 
 ```powershell
-python src/extrair_wikidata.py   # queries Wikidata, rewrites data/raw/ and data/processed/
+python src/extrair_wikidata.py   # reads data/curadoria/, queries Wikidata, rewrites data/raw/ and data/processed/
 ```
 
 Uses only the standard library. Output is sorted so reruns produce minimal diffs; Wikidata edits upstream still change the data.
 
 ## Data pipeline
 
-- `src/extrair_wikidata.py` runs one SPARQL query for clubs (`P31 = Q476028`) whose league (`P118`) is one of Séries A–D (QIDs in `LIGAS`), with current home venue (`P115` without end date `P582`), coordinates (`P625`), capacity (`P1083`) and location (`P131`).
-- `data/raw/wikidata_clubes_br.json` is the raw response; `data/processed/{clubes,estadios,ligas}.csv` are derived from it. Clubs reference stadiums and leagues by QID (`estadio_qid`, `ligas_qid` `;`-separated).
-- Known data gaps: `P118` mixes current and past leagues (so `ligas_qid` ≠ current division); some stadiums lack coordinates; some stadiums' `cidade` is a state because `P131` points there.
+- **Scope comes from curation, attributes from Wikidata.** `data/curadoria/divisoes_2026.csv` is the hand-curated list of 2026 Série A–D clubs (from the CBF standings pages), each mapped to a Wikidata QID. It's the source of truth for which clubs exist and their `serie`; `uf` and `cidade` were filled in manually. Rows with `revisar=sim` are uncertain mappings; a blank `wikidata_qid` means the club has no Wikidata item.
+- Wikidata's league property (`P118`) mixes current and past leagues and season items (`P3450`) have no participants (`P1923`) — don't derive divisions from Wikidata.
+- `src/extrair_wikidata.py` runs one SPARQL query (POST, `VALUES` over the curated QIDs) for label, founding (`P571`), HQ (`P159`), current home venue (`P115` without end date `P582`), coordinates (`P625`), capacity (`P1083`) and location (`P131`).
+- `data/raw/wikidata_clubes_br.json` is the raw response; `data/processed/{clubes,estadios,ligas}.csv` are derived from it plus the curation. `clubes.csv` has one row per curated club (also those without a QID), referencing stadiums by `estadio_qid`; `ligas.csv` maps `serie` letter → league QID.
+- Known data gaps: some clubs have no current venue in Wikidata and some stadiums lack coordinates (126/156 clubs are mappable); some stadiums' `cidade` is a state because `P131` points there.
+- New season: add `data/curadoria/divisoes_<ano>.csv` and point `CURADORIA` in the script at it.
 
 ## Living documents — keep them in sync
 

@@ -1,13 +1,14 @@
 # Tarefas
 
 ## Em andamento
-- [ ] Limpeza: identificar a divisão atual de cada clube (o Wikidata mistura ligas atuais e antigas)
+- [ ] Revisar os 8 clubes marcados com `revisar=sim` em `data/curadoria/divisoes_2026.csv`
 
 ## Próximas
-- [ ] Completar coordenadas de 16 estádios sem `P625`
-- [ ] Corrigir `cidade` de 16 estádios em que o Wikidata aponta o estado
-- [ ] 5 clubes sem estádio atual
-- [ ] Revisão manual dos dados do Brasil
+- [ ] Conferir `uf` e `cidade` da curadoria (preenchidos à mão)
+- [ ] 15 clubes sem estádio atual no Wikidata
+- [ ] 10 estádios sem coordenadas
+- [ ] 4 clubes sem item no Wikidata (IAPE, Tirol, Laguna, Abecat)
+- [ ] Corrigir `cidade` de estádios em que o Wikidata aponta o estado
 
 ## Concluídas
 - [x] Estrutura inicial de pastas e documentos
@@ -18,3 +19,4 @@
 - [x] Licença do código: MIT (`LICENSE`)
 - [x] Fase 1: fontes (Wikidata), formato (CSV + GeoJSON) e licença dos dados (CC BY 4.0)
 - [x] Script `src/extrair_wikidata.py`: 152 clubes, 136 estádios
+- [x] Curadoria 2026: 156 clubes das Séries A–D (CBF), 152 ligados ao Wikidata; 126 com coordenadas

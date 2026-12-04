@@ -3,7 +3,6 @@
   "vars": [
    "clube",
    "clubeLabel",
-   "liga",
    "fundacao",
    "sede",
    "sedeLabel",
@@ -18,67 +17,6 @@
  },
  "results": {
   "bindings": [
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "10000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1136204"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Camaçari",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2565650"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Camaçari Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-38.3153 -12.7169)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255195"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Armando Oliveira",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1968-11-08T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1136204"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Camaçari",
-     "xml:lang": "pt"
-    }
-   },
    {
     "capacidade": {
      "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
@@ -122,10 +60,6 @@
      "type": "literal",
      "value": "1912-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -137,6 +71,120 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Vitória",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "10000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q170578"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Aracaju",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2280399"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Club Sportivo Sergipe",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-37.07222222 -10.92333333)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3321545"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio João Hora de Oliveira",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1909-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q170578"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Aracaju",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "10000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q181056"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Boa Vista",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5612793"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Grêmio Atlético Sampaio",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-60.6606 2.83139)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q955522"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Flamarion Vasconcelos",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1965-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q181056"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Boa Vista",
      "xml:lang": "pt"
     }
    },
@@ -183,10 +231,6 @@
      "type": "literal",
      "value": "1925-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -198,128 +242,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Campina Grande",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "10000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193021"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Duque de Caxias",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1029050"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Duque de Caxias Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-43.305108 -22.585503)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402161"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Romário de Souza Faria",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1989-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193021"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Duque de Caxias",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "10000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193021"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Duque de Caxias",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1029050"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Duque de Caxias Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-43.305108 -22.585503)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402161"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Romário de Souza Faria",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "2005-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193021"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Duque de Caxias",
      "xml:lang": "pt"
     }
    },
@@ -365,10 +287,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "2004-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
     },
     "rank": {
      "type": "uri",
@@ -427,10 +345,6 @@
      "type": "literal",
      "value": "1931-07-13T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -442,67 +356,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Catalão",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "10000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q373705"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Ilhéus",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2984092"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Colo Colo de Futebol e Regatas",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-39.034119 -14.790639)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255494"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Mário Pessoa",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1948-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q373705"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Ilhéus",
      "xml:lang": "pt"
     }
    },
@@ -549,10 +402,6 @@
      "type": "literal",
      "value": "1962-01-04T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -564,128 +413,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Imperatriz",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "10000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q83189"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Goiânia",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1534448"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Goiânia Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-49.2625 -16.670833)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402144"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Olímpico Pedro Ludovico",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1938-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q83189"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Goiânia",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "11000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2102772"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Salgueiro",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2659531"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Salgueiro Atlético Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-39.119444 -8.075833)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402013"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Cornélio de Barros",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1972-05-23T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2102772"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Salgueiro",
      "xml:lang": "pt"
     }
    },
@@ -732,10 +459,6 @@
      "type": "literal",
      "value": "1938-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -747,6 +470,63 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Itabaiana",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1808637"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Cajazeiras",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7477427"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Serra Branca Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-38.566111 -6.900833)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q957258"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Perpétuo Corrêa Lima",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2007-07-13T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1808637"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Cajazeiras",
      "xml:lang": "pt"
     }
    },
@@ -792,10 +572,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "2006-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -854,10 +630,6 @@
      "type": "literal",
      "value": "1919-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -869,58 +641,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Itajaí",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "12000"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2868220"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Associação Atlética Colatina",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-40.63888889 -19.53888889)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255419"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Justiniano de Mello e Silva",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1978-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q933380"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Colatina",
      "xml:lang": "pt"
     }
    },
@@ -967,10 +687,6 @@
      "type": "literal",
      "value": "1930-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -982,6 +698,120 @@
     "sedeLabel": {
      "type": "literal",
      "value": "São Paulo",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12760"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165341"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Teresina",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10282979"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Fluminense Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-42.820792626 -5.084590085)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6552590"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Lindolfo Monteiro",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1938-01-31T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165341"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Teresina",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12760"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165341"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Teresina",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7190396"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Piauí Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-42.820792626 -5.084590085)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6552590"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Lindolfo Monteiro",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1948-08-15T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q165341"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Teresina",
      "xml:lang": "pt"
     }
    },
@@ -1028,10 +858,6 @@
      "type": "literal",
      "value": "1912-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -1043,67 +869,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Ponta Grossa",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "13722"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q188901"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Sorocaba",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2986008"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Esporte Clube São Bento",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-47.449056 -23.489556)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402120"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Centro de Integração Comunitário Walter Ribeiro",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1913-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q188901"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Sorocaba",
      "xml:lang": "pt"
     }
    },
@@ -1150,10 +915,6 @@
      "type": "literal",
      "value": "1936-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -1172,48 +933,44 @@
     "capacidade": {
      "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
      "type": "literal",
-     "value": "15000"
+     "value": "14000"
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1642662"
+     "value": "http://www.wikidata.org/entity/Q2011653"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Nova Lima",
+     "value": "Sousa",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q687712"
+     "value": "http://www.wikidata.org/entity/Q7565234"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Villa Nova Atlético Clube",
+     "value": "Sousa Esporte Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-43.844722222 -19.9875)"
+     "value": "Point(-38.223253 -6.755942)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402000"
+     "value": "http://www.wikidata.org/entity/Q10276778"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Municipal Castor Cifuentes",
+     "value": "Estádio Antônio Mariz",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1908-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
+     "value": "1991-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -1221,11 +978,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1642662"
+     "value": "http://www.wikidata.org/entity/Q2011653"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Nova Lima",
+     "value": "Sousa",
      "xml:lang": "pt"
     }
    },
@@ -1237,39 +994,40 @@
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q321331"
+     "value": "http://www.wikidata.org/entity/Q462218"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Novo Hamburgo",
+     "value": "Governador Valadares",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q762353"
+     "value": "http://www.wikidata.org/entity/Q2667613"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Esporte Clube Novo Hamburgo",
+     "value": "Esporte Clube Democrata",
      "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-41.94107222 -18.84941111)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277543"
+     "value": "http://www.wikidata.org/entity/Q9255300"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio do Vale",
+     "value": "Estádio José Mammoud Abbas",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1911-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1932-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -1277,11 +1035,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q321331"
+     "value": "http://www.wikidata.org/entity/Q462218"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Novo Hamburgo",
+     "value": "Governador Valadares",
      "xml:lang": "pt"
     }
    },
@@ -1289,48 +1047,44 @@
     "capacidade": {
      "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
      "type": "literal",
-     "value": "15000"
+     "value": "15324"
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q841222"
+     "value": "http://www.wikidata.org/entity/Q175"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Cariacica",
+     "value": "São Paulo",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2735045"
+     "value": "http://www.wikidata.org/entity/Q2627402"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Associação Desportiva Ferroviária Vale do Rio Doce",
+     "value": "Esporte Clube Noroeste",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-40.355833 -20.334444)"
+     "value": "Point(-49.097611 -22.324064)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402028"
+     "value": "http://www.wikidata.org/entity/Q10276739"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Engenheiro Alencar Araripe",
+     "value": "Estádio Alfredo de Castilho",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1963-06-17T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1910-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -1338,133 +1092,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q841222"
+     "value": "http://www.wikidata.org/entity/Q241645"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Cariacica",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "15471"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q983524"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Varginha",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q919695"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Boa Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-45.414167 -21.57)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q6814167"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Municipal Prefeito Dilzon Luiz de Melo",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1947-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q983524"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Varginha",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "15769"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q905157"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Guaratinguetá",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2590133"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Guaratinguetá Futebol Ltda.",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-45.1853 -22.8072)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402111"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Municipal Professor Dario Rodrigues Leite",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1998-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q905157"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Guaratinguetá",
+     "value": "Bauru",
      "xml:lang": "pt"
     }
    },
@@ -1485,11 +1117,11 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3334769"
+     "value": "http://www.wikidata.org/entity/Q20059057"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Nacional Fast Clube",
+     "value": "Manaus Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
@@ -1509,11 +1141,7 @@
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1930-07-08T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "2013-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -1546,11 +1174,11 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3334769"
+     "value": "http://www.wikidata.org/entity/Q20059057"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Nacional Fast Clube",
+     "value": "Manaus Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
@@ -1570,11 +1198,7 @@
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1930-07-08T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "2013-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -1598,44 +1222,40 @@
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q817227"
+     "value": "http://www.wikidata.org/entity/Q984780"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Juazeiro do Norte",
+     "value": "Mesquita",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1028545"
+     "value": "http://www.wikidata.org/entity/Q463147"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Associação Desportiva Recreativa Cultural Icasa",
+     "value": "America Football Club",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-39.3178 -7.2242)"
+     "value": "Point(-43.419722 -22.795278)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402099"
+     "value": "http://www.wikidata.org/entity/Q5402039"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Mauro Sampaio",
+     "value": "Estádio Giulite Coutinho",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1963-05-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
+     "value": "1904-09-18T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -1643,72 +1263,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q817227"
+     "value": "http://www.wikidata.org/entity/Q8678"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Juazeiro do Norte",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "16000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q817227"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Juazeiro do Norte",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3118770"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Guarani Esporte Clube (Ceará)",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-39.3178 -7.2242)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402099"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Mauro Sampaio",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1941-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q817227"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Juazeiro do Norte",
+     "value": "Rio de Janeiro",
      "xml:lang": "pt"
     }
    },
@@ -1755,10 +1314,6 @@
      "type": "literal",
      "value": "1912-04-14T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -1770,128 +1325,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Santos",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "16143"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q745307"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Itápolis",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q966183"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Oeste Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-48.80502 -21.59175)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277348"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Municipal dos Amaros",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1921-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q745307"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Itápolis",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "16274"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q194343"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Feira de Santana",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2667700"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Fluminense de Feira Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-38.97235 -12.244583)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402061"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Alberto Oliveira",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1941-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q194343"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Feira de Santana",
      "xml:lang": "pt"
     }
    },
@@ -1938,10 +1371,6 @@
      "type": "literal",
      "value": "1952-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -1999,10 +1428,6 @@
      "type": "literal",
      "value": "1952-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -2059,71 +1484,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1905-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q12829733"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Belém",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "17518"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q12829733"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Belém",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2552872"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Clube do Remo",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-48.465833 -1.445)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4841281"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Evandro Almeida",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1905-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -2182,10 +1542,6 @@
      "type": "literal",
      "value": "1923-09-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -2242,10 +1598,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1911-09-07T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -2304,10 +1656,6 @@
      "type": "literal",
      "value": "1915-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -2330,44 +1678,40 @@
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q168929"
+     "value": "http://www.wikidata.org/entity/Q175"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Campo Grande",
+     "value": "São Paulo",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1906646"
+     "value": "http://www.wikidata.org/entity/Q1675351"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Marília Atlético Clube",
+     "value": "Ituano Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-49.939406 -22.219478)"
+     "value": "Point(-47.288083 -23.280554)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5401978"
+     "value": "http://www.wikidata.org/entity/Q5402138"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Bento de Abreu Sampaio Vidal",
+     "value": "Estádio Municipal Doutor Novelli Júnior",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1942-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1947-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -2375,11 +1719,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q737660"
+     "value": "http://www.wikidata.org/entity/Q957653"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Marília",
+     "value": "Itu",
      "xml:lang": "pt"
     }
    },
@@ -2391,44 +1735,40 @@
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q191652"
+     "value": "http://www.wikidata.org/entity/Q22050101"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Santo André",
+     "value": "Alagoinhas",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1274296"
+     "value": "http://www.wikidata.org/entity/Q2067179"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Esporte Clube Santo André",
+     "value": "Alagoinhas Atlético Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-46.509167 -23.669444)"
+     "value": "Point(-38.4152 -12.1403)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3030847"
+     "value": "http://www.wikidata.org/entity/Q9255173"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Bruno José Daniel",
+     "value": "Estádio Municipal Antônio de Figueiredo Carneiro",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1967-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1970-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -2436,72 +1776,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q191652"
+     "value": "http://www.wikidata.org/entity/Q22050101"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Santo André",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "18000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q983714"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Rondonópolis",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2565917"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Sociedade Esportiva Vila Aurora",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-54.600236 -16.457782)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255385"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Engenheiro Luthero Lopes",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1964-05-05T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q983714"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Rondonópolis",
+     "value": "Alagoinhas",
      "xml:lang": "pt"
     }
    },
@@ -2547,10 +1826,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1973-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -2609,10 +1884,6 @@
      "type": "literal",
      "value": "1947-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -2624,128 +1895,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Criciúma",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "19524"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q659450"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Santarém",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10375664"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "São Francisco Futebol Clube (Santarém)",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-54.714661 -2.443853)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402052"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Colosso do Tapajós",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1929-10-30T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q659450"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Santarém",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "19524"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q659450"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Santarém",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2622502"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "São Raimundo Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-54.714661 -2.443853)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402052"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Colosso do Tapajós",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1944-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q659450"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Santarém",
      "xml:lang": "pt"
     }
    },
@@ -2791,10 +1940,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1921-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
     },
     "rank": {
      "type": "uri",
@@ -2853,10 +1998,6 @@
      "type": "literal",
      "value": "1900-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -2914,10 +2055,6 @@
      "type": "literal",
      "value": "1901-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -2929,67 +2066,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Recife",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "19900"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q600310"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Mogi Mirim",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2419887"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Mogi Mirim Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-46.962561 -22.439642)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3206405"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Vail Chaves",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1932-02-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q600310"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Mogi Mirim",
      "xml:lang": "pt"
     }
    },
@@ -3035,10 +2111,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1914-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -3097,10 +2169,6 @@
      "type": "literal",
      "value": "1914-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -3132,11 +2200,11 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2587703"
+     "value": "http://www.wikidata.org/entity/Q25426917"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Rio Branco Football Club",
+     "value": "Sport Clube Humaitá",
      "xml:lang": "pt"
     },
     "coord": {
@@ -3156,11 +2224,7 @@
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1919-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
+     "value": "2005-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -3168,133 +2232,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q171612"
+     "value": "http://www.wikidata.org/entity/Q1772602"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Rio Branco",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "20000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q223422"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Anápolis",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2662962"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Associação Atlética Anapolina",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-48.955584 -16.346499)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402063"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Jonas Duarte",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1948-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q223422"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Anápolis",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "20000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q223422"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Anápolis",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2662962"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Associação Atlética Anapolina",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-48.955761 -16.346347)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402063"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Jonas Duarte",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1948-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q223422"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Anápolis",
+     "value": "Porto Acre",
      "xml:lang": "pt"
     }
    },
@@ -3340,10 +2282,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1946-05-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -3402,10 +2340,6 @@
      "type": "literal",
      "value": "1946-05-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -3428,44 +2362,40 @@
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4361"
+     "value": "http://www.wikidata.org/entity/Q93572"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Curitiba",
+     "value": "Gama",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q838534"
+     "value": "http://www.wikidata.org/entity/Q375697"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Paraná Clube",
+     "value": "Sociedade Esportiva do Gama",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-49.255833 -25.439444)"
+     "value": "Point(-48.062222 -16.0125)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1370663"
+     "value": "http://www.wikidata.org/entity/Q388816"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Durival Britto e Silva",
+     "value": "Estádio Walmir Campelo Bezerra",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1989-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
+     "value": "1975-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -3473,11 +2403,68 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4361"
+     "value": "http://www.wikidata.org/entity/Q93572"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Curitiba",
+     "value": "Gama",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "20287"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q626247"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Araraquara",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4810263"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Associação Ferroviária de Esportes",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-48.170071 -21.774446)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5402040"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Doutor Adhemar de Barros",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1950-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q626247"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Araraquara",
      "xml:lang": "pt"
     }
    },
@@ -3523,10 +2510,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1912-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -3584,10 +2567,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -3646,10 +2625,6 @@
      "type": "literal",
      "value": "1912-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -3706,10 +2681,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -3768,10 +2739,6 @@
      "type": "literal",
      "value": "1914-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -3828,10 +2795,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1976-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -3890,10 +2853,6 @@
      "type": "literal",
      "value": "1920-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -3950,10 +2909,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1920-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -4012,10 +2967,6 @@
      "type": "literal",
      "value": "1928-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4027,67 +2978,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Bragança Paulista",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "22000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q956017"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Luziânia",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2868225"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Associação Atlética Luziânia",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-47.9411 -16.2466)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402187"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Zequinha Roriz",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1995-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q956017"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Luziânia",
      "xml:lang": "pt"
     }
    },
@@ -4133,10 +3023,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1976-01-29T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -4195,10 +3081,6 @@
      "type": "literal",
      "value": "1973-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4255,10 +3137,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1908-03-25T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -4317,10 +3195,6 @@
      "type": "literal",
      "value": "1912-04-30T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4378,10 +3252,6 @@
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4393,67 +3263,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Limeira",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "25000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q43255"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Rio Grande do Norte",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2338150"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Associação Cultural Esporte Clube Baraúnas",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-37.35694444 -5.18555556)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255325"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Leonardo Nogueira",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1960-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q694845"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Mossoró",
      "xml:lang": "pt"
     }
    },
@@ -4500,10 +3309,6 @@
      "type": "literal",
      "value": "1898-08-21T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4515,6 +3320,120 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Rio de Janeiro",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "25000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q949798"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Pouso Alegre",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10352225"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Pouso Alegre Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-45.921667 -22.251389)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9255402"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Municipal Irmão Gino Maria Rossi",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1913-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q949798"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Pouso Alegre",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "28125"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q205681"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Cascavel",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5510503"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Futebol Clube Cascavel",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-53.502538 -24.975015)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5402146"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Olímpico Regional Arnaldo Busatto",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2008-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q205681"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Cascavel",
      "xml:lang": "pt"
     }
    },
@@ -4560,10 +3479,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1911-04-02T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -4622,10 +3537,6 @@
      "type": "literal",
      "value": "1919-06-15T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4683,10 +3594,6 @@
      "type": "literal",
      "value": "1924-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4698,67 +3605,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Erechim",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "30000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q651874"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Dourados",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q768249"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Clube Desportivo Sete de Setembro",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-54.781944 -22.244167)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5302299"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Fredis Saldivar",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1994-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q651874"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Dourados",
      "xml:lang": "pt"
     }
    },
@@ -4804,10 +3650,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1913-06-29T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -4866,10 +3708,6 @@
      "type": "literal",
      "value": "1935-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -4927,9 +3765,62 @@
      "type": "literal",
      "value": "1947-01-01T00:00:00Z"
     },
-    "liga": {
+    "rank": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q180215"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Macapá",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3100"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q180215"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Macapá",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7099944"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Oratório Recreativo Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-51.080825 6.91666E-4)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q8069681"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Milton Corrêa",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1969-08-15T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -4988,10 +3879,6 @@
      "type": "literal",
      "value": "1918-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5010,48 +3897,44 @@
     "capacidade": {
      "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
      "type": "literal",
-     "value": "31863"
+     "value": "3300"
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193019"
+     "value": "http://www.wikidata.org/entity/Q181056"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Juiz de Fora",
+     "value": "Boa Vista",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1029041"
+     "value": "http://www.wikidata.org/entity/Q3509866"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Tupi Football Club",
+     "value": "São Raimundo Esporte Clube (Roraima)",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-43.378056 -21.7875)"
+     "value": "Point(-60.7209 2.81878)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402116"
+     "value": "http://www.wikidata.org/entity/Q10277418"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Municipal Radialista Mario Helênio",
+     "value": "Estádio Raimundo Ribeiro de Souza",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1912-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
+     "value": "1963-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -5059,72 +3942,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193019"
+     "value": "http://www.wikidata.org/entity/Q181056"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Juiz de Fora",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "33000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193350"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Itumbiara",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1675356"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Itumbiara Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-49.243611 -18.408611)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9296890"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Municipal Juscelino Kubitschek",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1970-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193350"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Itumbiara",
+     "value": "Boa Vista",
      "xml:lang": "pt"
     }
    },
@@ -5170,10 +3992,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1914-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
     },
     "rank": {
      "type": "uri",
@@ -5232,10 +4050,6 @@
      "type": "literal",
      "value": "1909-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5247,67 +4061,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Curitiba",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "35000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193016"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Campina Grande",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1031192"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Campinense Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-35.880833 -7.253889)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q975748"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Governador Ernani Sátyro",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1915-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q193016"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Campina Grande",
      "xml:lang": "pt"
     }
    },
@@ -5353,10 +4106,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "2000-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
     },
     "rank": {
      "type": "uri",
@@ -5415,10 +4164,6 @@
      "type": "literal",
      "value": "1905-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5475,10 +4220,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1899-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -5537,10 +4278,6 @@
      "type": "literal",
      "value": "1956-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5598,10 +4335,6 @@
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5613,6 +4346,63 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Maceió",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1794367"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Riachão do Jacuípe",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5399102"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Esporte Clube Jacuipense",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-39.379167 -11.807778)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q959705"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Eliel Martins",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1965-04-21T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1794367"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Riachão do Jacuípe",
      "xml:lang": "pt"
     }
    },
@@ -5659,10 +4449,6 @@
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5674,6 +4460,63 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Maceió",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q43463"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Fortaleza",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2946174"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Futebol Clube Atlético Cearense",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-38.449167 -3.818056)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9255174"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Antônio Cruz",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1982-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q43463"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Fortaleza",
      "xml:lang": "pt"
     }
    },
@@ -5719,10 +4562,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1931-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
     },
     "rank": {
      "type": "uri",
@@ -5781,10 +4620,6 @@
      "type": "literal",
      "value": "1934-05-20T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5841,10 +4676,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1923-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -5903,10 +4734,6 @@
      "type": "literal",
      "value": "1937-09-13T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -5963,10 +4790,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1932-09-24T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -6025,10 +4848,6 @@
      "type": "literal",
      "value": "1924-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -6040,128 +4859,6 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Curitiba",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "42924"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q40040"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Amazonas",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2621772"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "América Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-60.028056 -3.083056)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q641527"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Arena Amazônia",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1939-08-02T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q40236"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Manaus",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "42924"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q40236"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Manaus",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2621772"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "América Futebol Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-60.028056 -3.083056)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q641527"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Arena Amazônia",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1939-08-02T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q40236"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Manaus",
      "xml:lang": "pt"
     }
    },
@@ -6207,10 +4904,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "2001-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
     },
     "rank": {
      "type": "uri",
@@ -6269,10 +4962,6 @@
      "type": "literal",
      "value": "1949-05-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -6329,10 +5018,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1914-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -6391,10 +5076,6 @@
      "type": "literal",
      "value": "1924-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -6413,48 +5094,44 @@
     "capacidade": {
      "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
      "type": "literal",
-     "value": "44200"
+     "value": "4500"
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q165341"
+     "value": "http://www.wikidata.org/entity/Q194374"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Teresina",
+     "value": "Ijuí",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2668486"
+     "value": "http://www.wikidata.org/entity/Q5399137"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Esporte Clube Flamengo",
+     "value": "Esporte Clube São Luiz",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-42.793 -5.116)"
+     "value": "Point(-53.918953 -28.393003)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255268"
+     "value": "http://www.wikidata.org/entity/Q9255144"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Governador Alberto Tavares Silva",
+     "value": "Estádio 19 de Outubro",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1937-12-08T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1938-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -6462,72 +5139,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q165341"
+     "value": "http://www.wikidata.org/entity/Q194374"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Teresina",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "44200"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q165341"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Teresina",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3458836"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "River Atlético Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-42.793 -5.116)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255268"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Governador Alberto Tavares Silva",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1946-03-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q165341"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Teresina",
+     "value": "Ijuí",
      "xml:lang": "pt"
     }
    },
@@ -6573,10 +5189,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1982-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -6635,10 +5247,6 @@
      "type": "literal",
      "value": "1915-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -6650,6 +5258,63 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Natal",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "45000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q168929"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Campo Grande",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q671621"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Operário Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-54.609722 -20.501389)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3309154"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Universitário Pedro Pedrossian",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1938-08-28T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q168929"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Campo Grande",
      "xml:lang": "pt"
     }
    },
@@ -6696,10 +5361,6 @@
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -6711,6 +5372,120 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Vitória",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "46000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40040"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Amazonas",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q513549"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Nacional Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-60.028056 -3.083056)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q379306"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Vivaldo Lima",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1913-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40236"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Manaus",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "46000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40236"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Manaus",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q513549"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Nacional Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-60.028056 -3.083056)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q379306"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Vivaldo Lima",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1913-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40236"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Manaus",
      "xml:lang": "pt"
     }
    },
@@ -6756,10 +5531,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1904-08-12T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -6818,10 +5589,6 @@
      "type": "literal",
      "value": "1910-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#PreferredRank"
@@ -6878,10 +5645,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1931-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -6940,10 +5703,6 @@
      "type": "literal",
      "value": "1909-04-04T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7000,10 +5759,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1979-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -7062,10 +5817,6 @@
      "type": "literal",
      "value": "1987-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7113,10 +5864,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1903-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -7175,10 +5922,6 @@
      "type": "literal",
      "value": "1922-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7236,10 +5979,6 @@
      "type": "literal",
      "value": "1943-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7296,10 +6035,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1937-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -7358,10 +6093,6 @@
      "type": "literal",
      "value": "1943-04-06T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7419,10 +6150,6 @@
      "type": "literal",
      "value": "1918-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7441,48 +6168,44 @@
     "capacidade": {
      "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
      "type": "literal",
-     "value": "57876"
+     "value": "6000"
     },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q43463"
+     "value": "http://www.wikidata.org/entity/Q2288052"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Fortaleza",
+     "value": "Lagarto",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2565016"
+     "value": "http://www.wikidata.org/entity/Q6471925"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Guarany Sporting Club",
+     "value": "Lagarto Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-38.522481 -3.807267)"
+     "value": "Point(-37.672222 -10.921389)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q958185"
+     "value": "http://www.wikidata.org/entity/Q9255515"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Governador Plácido Castelo",
+     "value": "Estádio Paulo Barreto de Menezes",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1938-07-02T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
+     "value": "2009-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -7490,11 +6213,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1815899"
+     "value": "http://www.wikidata.org/entity/Q2288052"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Sobral",
+     "value": "Lagarto",
      "xml:lang": "pt"
     }
    },
@@ -7540,10 +6263,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1989-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -7602,10 +6321,6 @@
      "type": "literal",
      "value": "1914-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7662,10 +6377,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1903-09-15T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -7724,10 +6435,6 @@
      "type": "literal",
      "value": "1921-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7785,10 +6492,6 @@
      "type": "literal",
      "value": "1908-03-25T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -7820,11 +6523,11 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2621788"
+     "value": "http://www.wikidata.org/entity/Q2937395"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Brasília Futebol Clube",
+     "value": "Capital Clube de Futebol",
      "xml:lang": "pt"
     },
     "coord": {
@@ -7844,11 +6547,7 @@
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1975-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "2005-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -7856,128 +6555,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2844"
+     "value": "http://www.wikidata.org/entity/Q3778442"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Brasília",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "7000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q172512"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Porto Velho",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q25430908"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Rondoniense Social Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-63.910556 -8.757222)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5401951"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Aluízio Ferreira",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "2010-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q172512"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Porto Velho",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "7000"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q194343"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Feira de Santana",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3277738"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Associação Desportiva Bahia de Feira",
-     "xml:lang": "pt"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q56350603"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Professor Jodilton Souza",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1937-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q194343"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Feira de Santana",
+     "value": "Guará",
      "xml:lang": "pt"
     }
    },
@@ -8023,10 +6605,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1895-11-15T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
     },
     "rank": {
      "type": "uri",
@@ -8085,10 +6663,6 @@
      "type": "literal",
      "value": "1902-07-21T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -8120,11 +6694,11 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2869503"
+     "value": "http://www.wikidata.org/entity/Q3150038"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Atlético Acreano",
+     "value": "Independência Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
@@ -8144,11 +6718,7 @@
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1952-04-17T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1946-08-02T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -8201,10 +6771,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "2002-02-13T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -8263,10 +6829,6 @@
      "type": "literal",
      "value": "1913-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -8278,6 +6840,58 @@
     "sedeLabel": {
      "type": "literal",
      "value": "Porto Alegre",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "capacidade": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8000"
+    },
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40885"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Alagoas",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q949546"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Clube Sociedade Esportiva",
+     "xml:lang": "pt"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9255421"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Juca Sampaio",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1947-06-21T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q948268"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Palmeira dos Índios",
      "xml:lang": "pt"
     }
    },
@@ -8323,10 +6937,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1933-05-09T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
     },
     "rank": {
      "type": "uri",
@@ -8376,10 +6986,6 @@
      "type": "literal",
      "value": "1937-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#PreferredRank"
@@ -8395,51 +7001,42 @@
     }
    },
    {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "9564"
-    },
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2419968"
+     "value": "http://www.wikidata.org/entity/Q119140"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Bangu",
+     "value": "Bagé",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q788363"
+     "value": "http://www.wikidata.org/entity/Q1976519"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Bangu Atlético Clube",
+     "value": "Guarany Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-43.456575 -22.872497)"
+     "value": "Point(-54.09564444 -31.33576944)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402090"
+     "value": "http://www.wikidata.org/entity/Q10276776"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Proletário Guilherme da Silveira",
+     "value": "Estádio Antônio Magalhães Rossel",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1904-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1907-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -8447,179 +7044,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q8678"
+     "value": "http://www.wikidata.org/entity/Q119140"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Rio de Janeiro",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "capacidade": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
-     "type": "literal",
-     "value": "9564"
-    },
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q8678"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Rio de Janeiro",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q788363"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Bangu Atlético Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-43.456575 -22.872497)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5402090"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Proletário Guilherme da Silveira",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1904-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q8678"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Rio de Janeiro",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1003392"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Formosa",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4491907"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Bosque Formosa Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10276873"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Diogo Francisco Gomes",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1978-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1003392"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Formosa",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q119158"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Distrito Federal",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2946171"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Centro de Ensino Unificado de Brasília Esporte Clube",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-47.97075 -15.82668)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q18476082"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Edson Arantes do Nascimento",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1968-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2844"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Brasília",
+     "value": "Bagé",
      "xml:lang": "pt"
     }
    },
@@ -8635,11 +7064,11 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2565662"
+     "value": "http://www.wikidata.org/entity/Q2907374"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Clube Atlético Metropolitano",
+     "value": "Blumenau Esporte Clube",
      "xml:lang": "pt"
     },
     "estadio": {
@@ -8654,11 +7083,7 @@
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "2002-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1919-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -8677,95 +7102,92 @@
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1646975"
+     "value": "http://www.wikidata.org/entity/Q171612"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Ariquemes",
+     "value": "Rio Branco",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q25431383"
+     "value": "http://www.wikidata.org/entity/Q10288157"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Real Desportivo Ariquemes Futebol Clube",
+     "value": "Galvez Esporte Clube",
      "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-67.848972222 -9.999611111)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10276971"
+     "value": "http://www.wikidata.org/entity/Q74118097"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Gentil Valério",
-     "xml:lang": "pt"
+     "value": "Estádio Antônio Aquino Lopes",
+     "xml:lang": "en"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "2011-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1646975"
+     "value": "http://www.wikidata.org/entity/Q171612"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Ariquemes",
+     "value": "Rio Branco",
      "xml:lang": "pt"
     }
    },
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q168929"
+     "value": "http://www.wikidata.org/entity/Q175"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Campo Grande",
+     "value": "São Paulo",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2669554"
+     "value": "http://www.wikidata.org/entity/Q10292312"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Clube Esportivo Nova Esperança",
+     "value": "Grêmio Novorizontino",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-54.6352445 -20.546276)"
+     "value": "Point(-49.232135227 -21.466880631)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q16493439"
+     "value": "http://www.wikidata.org/entity/Q10277026"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Arena da Paz",
+     "value": "Estádio Jorge Ismael de Biasi",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1999-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "2001-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -8773,11 +7195,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q168929"
+     "value": "http://www.wikidata.org/entity/Q1815907"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Campo Grande",
+     "value": "Novo Horizonte",
      "xml:lang": "pt"
     }
    },
@@ -8819,10 +7241,6 @@
      "type": "literal",
      "value": "1925-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -8849,30 +7267,26 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5136486"
+     "value": "http://www.wikidata.org/entity/Q2631312"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Clube Atlético Penapolense",
+     "value": "Esporte Clube XV de Novembro",
      "xml:lang": "pt"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277296"
+     "value": "http://www.wikidata.org/entity/Q10277429"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Municipal Tenente Carriço",
+     "value": "Estádio Roberto Gomes Pedrosa",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1944-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1913-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -8880,55 +7294,51 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q986508"
+     "value": "http://www.wikidata.org/entity/Q330175"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Penápolis",
+     "value": "Piracicaba",
      "xml:lang": "pt"
     }
    },
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1763574"
+     "value": "http://www.wikidata.org/entity/Q175"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "São Mateus",
+     "value": "São Paulo",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2598805"
+     "value": "http://www.wikidata.org/entity/Q4810256"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Centro Educativo Recreativo Associação Atlética São Mateus",
+     "value": "Associação Esportiva Velo Clube Rioclarense",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-39.85555556 -18.72222222)"
+     "value": "Point(-47.556510494 -22.418155938)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277125"
+     "value": "http://www.wikidata.org/entity/Q10276821"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Manoel Moreira Sobrinho",
+     "value": "Estádio Benito Agnelo Castellano",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1963-12-13T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1910-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -8936,106 +7346,51 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1763574"
+     "value": "http://www.wikidata.org/entity/Q291277"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "São Mateus",
+     "value": "Rio Claro",
      "xml:lang": "pt"
     }
    },
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q180215"
+     "value": "http://www.wikidata.org/entity/Q175"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Macapá",
+     "value": "São Paulo",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2067050"
+     "value": "http://www.wikidata.org/entity/Q557103"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Clube Atlético Cristal",
-     "xml:lang": "pt"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9255264"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Municipal Glicério Marques",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1969-11-15T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q180215"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Macapá",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1806710"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Itapemirim",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q9778920"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Clube Atlético Itapemirim",
+     "value": "São Bernardo Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-40.829167 -21.006667)"
+     "value": "Point(-46.556388888 -23.699944444)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q19710336"
+     "value": "http://www.wikidata.org/entity/Q10277414"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio José Olívio Soares",
+     "value": "Estádio Primeiro de Maio (São Bernardo do Campo)",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1965-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "2004-12-20T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -9043,50 +7398,51 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1806710"
+     "value": "http://www.wikidata.org/entity/Q184403"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Itapemirim",
+     "value": "São Bernardo do Campo",
      "xml:lang": "pt"
     }
    },
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q40030"
+     "value": "http://www.wikidata.org/entity/Q175"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Rio Grande do Sul",
+     "value": "São Paulo",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1768564"
+     "value": "http://www.wikidata.org/entity/Q7011361"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Cerâmica Atlético Clube",
+     "value": "Esporte Clube Água Santa",
      "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-46.612861111 -23.723416666)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10276783"
+     "value": "http://www.wikidata.org/entity/Q24232745"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Antônio Vieira Ramos",
+     "value": "Estádio Distrital do Inamar",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1950-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1981-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -9094,11 +7450,303 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q694822"
+     "value": "http://www.wikidata.org/entity/Q651891"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Gravataí",
+     "value": "Diadema",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1982827"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Águia Branca",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7301009"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Real Noroeste Capixaba Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-40.73944444 -18.98666667)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10277051"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio José Olímpio da Rocha",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2008-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1982827"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Águia Branca",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2007466"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Tombos",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1138634"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Tombense Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-42.030277777 -20.9075)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18476053"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Antônio Guimarães de Almeida",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1914-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2007466"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Tombos",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2011871"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Ivinhema",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6099009"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Ivinhema Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10277110"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Luiz Saraiva Vieira",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2006-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2011871"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Ivinhema",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q22060469"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Altos",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q23465149"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Associação Atlética de Altos",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-42.445382122 -5.037970425)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56349392"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Municipal Felipe Raulino",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2013-01-01T00:00:00Z"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q22060469"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Altos",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40040"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Amazonas",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q86729529"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Amazonas Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-60.034 -3.1225)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18476159"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Municipal Carlos Zamith",
+     "xml:lang": "pt"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40236"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Manaus",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40942"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Pernambuco",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10372660"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Sociedade Esportiva Decisão Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10276808"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Arthur Tavares Melo",
+     "xml:lang": "pt"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2341964"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Bonito",
      "xml:lang": "pt"
     }
    },
@@ -9114,35 +7762,31 @@
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2656570"
+     "value": "http://www.wikidata.org/entity/Q3345324"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Boavista Sport Club",
+     "value": "Nova Iguaçu Futebol Clube",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-42.476072 -22.895439)"
+     "value": "Point(-43.76948889 -24.254675)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q18476094"
+     "value": "http://www.wikidata.org/entity/Q10277090"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Elcyr Resende de Mendonça",
+     "value": "Estádio Jânio Moraes",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1961-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "1990-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -9150,11 +7794,11 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q653716"
+     "value": "http://www.wikidata.org/entity/Q188897"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Saquarema",
+     "value": "Nova Iguaçu",
      "xml:lang": "pt"
     }
    },
@@ -9196,10 +7840,6 @@
      "type": "literal",
      "value": "1908-03-25T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q206813"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#PreferredRank"
@@ -9217,220 +7857,77 @@
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q43255"
+     "value": "http://www.wikidata.org/entity/Q43463"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Rio Grande do Norte",
+     "value": "Fortaleza",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q18480811"
+     "value": "http://www.wikidata.org/entity/Q7579332"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Globo Futebol Clube",
+     "value": "Sport Club Maguary",
      "xml:lang": "pt"
     },
     "coord": {
      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
      "type": "literal",
-     "value": "Point(-35.45917 -5.6496)"
+     "value": "Point(-38.488509 -3.832126)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q18476135"
+     "value": "http://www.wikidata.org/entity/Q10277472"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Manoel Dantas Barretto",
+     "value": "Estádio Valter Lacerda",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "2012-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2037826"
+     "value": "2009-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1759622"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Ceará-Mirim",
-     "xml:lang": "pt"
     }
    },
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q43255"
+     "value": "http://www.wikidata.org/entity/Q478818"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Rio Grande do Norte",
+     "value": "São José dos Pinhais",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4407859"
+     "value": "http://www.wikidata.org/entity/Q28680247"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Sport Club Santa Cruz",
+     "value": "Independente Futebol São Joseense",
      "xml:lang": "pt"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10276998"
+     "value": "http://www.wikidata.org/entity/Q10277200"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Iberê Ferreira de Souza",
+     "value": "Estádio Municipal Doutor Tancredo Neves",
      "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "2003-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1854793"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Santa Cruz",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4361"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Curitiba",
-     "xml:lang": "pt"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2536648"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Sport Club Corinthians Paranaense",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-49.31868889 -25.4312)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277012"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Janguito Malucelli",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1994-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4361"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Curitiba",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "cidade": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q622830"
-    },
-    "cidadeLabel": {
-     "type": "literal",
-     "value": "Caruaru",
-     "xml:lang": "pt-br"
-    },
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q768225"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Clube Atlético do Porto",
-     "xml:lang": "pt"
-    },
-    "coord": {
-     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
-     "type": "literal",
-     "value": "Point(-35.97955 -8.28977)"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q48855163"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Antônio Inácio de Souza",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1983-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q622830"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Caruaru",
-     "xml:lang": "pt-br"
     }
    },
    {
@@ -9470,10 +7967,6 @@
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
      "value": "1997-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "rank": {
      "type": "uri",
@@ -9522,10 +8015,6 @@
      "type": "literal",
      "value": "2006-02-20T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -9543,39 +8032,40 @@
    {
     "cidade": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q762009"
+     "value": "http://www.wikidata.org/entity/Q737644"
     },
     "cidadeLabel": {
      "type": "literal",
-     "value": "Lages",
+     "value": "Betim",
      "xml:lang": "pt"
     },
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3058500"
+     "value": "http://www.wikidata.org/entity/Q65165267"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Esporte Clube Internacional de Lages",
+     "value": "Betim Futebol",
      "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-44.23666667 -19.94861111)"
     },
     "estadio": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277484"
+     "value": "http://www.wikidata.org/entity/Q10277085"
     },
     "estadioLabel": {
      "type": "literal",
-     "value": "Estádio Vidal Ramos Júnior",
+     "value": "Estádio Jurandir Elias",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1949-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "2019-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -9583,11 +8073,188 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q762009"
+     "value": "http://www.wikidata.org/entity/Q737644"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Lages",
+     "value": "Betim",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q740965"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "São João del-Rei",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q9636189"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Athletic Club",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-44.243408 -21.127528)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11697182"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Joaquim Portugal",
+     "xml:lang": "pt"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q740965"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "São João del-Rei",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "cidade": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842713"
+    },
+    "cidadeLabel": {
+     "type": "literal",
+     "value": "Itajaí",
+     "xml:lang": "pt"
+    },
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q16496883"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Barra Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-48.665569 -26.906319)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q28680134"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Camilo Mussi",
+     "xml:lang": "pt"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q598016"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Balneário Camboriú",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10275183"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Esporte Clube Maricá",
+     "xml:lang": "pt"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q847037"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Maricá",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10282853"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Floresta Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1954-01-01T00:00:00Z"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q43463"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Fortaleza",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10302224"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Inhumas Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-49.49316944 -16.37274722)"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10277505"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Zico Brandão",
+     "xml:lang": "pt"
+    },
+    "rank": {
+     "type": "uri",
+     "value": "http://wikiba.se/ontology#NormalRank"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q986245"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Inhumas",
      "xml:lang": "pt"
     }
    },
@@ -9600,10 +8267,6 @@
      "type": "literal",
      "value": "Santa Catarina Clube",
      "xml:lang": "pt"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
     },
     "sede": {
      "type": "uri",
@@ -9618,66 +8281,55 @@
    {
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q142174352"
+     "value": "http://www.wikidata.org/entity/Q108686294"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Olímpia Esporte Clube",
-     "xml:lang": "en"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q610175"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q28441"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "São Luís",
+     "value": "Manauara Esporte Clube",
      "xml:lang": "pt"
     }
    },
    {
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1768322"
+     "value": "http://www.wikidata.org/entity/Q110761985"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "JV Lideral Futebol Clube",
+     "value": "Maringá Futebol Clube",
      "xml:lang": "pt"
-    },
-    "estadio": {
+    }
+   },
+   {
+    "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277496"
+     "value": "http://www.wikidata.org/entity/Q113519315"
     },
-    "estadioLabel": {
+    "clubeLabel": {
      "type": "literal",
-     "value": "Estádio Walter Lira",
+     "value": "Primavera Atlético Clube",
      "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q128554051"
     },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "clubeLabel": {
      "type": "literal",
-     "value": "2005-01-01T00:00:00Z"
-    },
-    "liga": {
+     "value": "Porto Sport Club",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "http://www.wikidata.org/entity/Q130543705"
     },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q504755"
-    },
-    "sedeLabel": {
+    "clubeLabel": {
      "type": "literal",
-     "value": "Imperatriz",
+     "value": "Monte Roraima Futebol Clube",
      "xml:lang": "pt"
     }
    },
@@ -9710,10 +8362,6 @@
      "type": "literal",
      "value": "1985-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "rank": {
      "type": "uri",
      "value": "http://wikiba.se/ontology#NormalRank"
@@ -9731,30 +8379,161 @@
    {
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2501397"
+     "value": "http://www.wikidata.org/entity/Q3109914"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Comercial Atlético Clube",
-     "xml:lang": "pt"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10276872"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Deusdeth Melo",
+     "value": "Goiatuba Esporte Clube",
      "xml:lang": "pt"
     },
     "fundacao": {
      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
      "type": "literal",
-     "value": "1945-04-21T00:00:00Z"
+     "value": "1970-01-01T00:00:00Z"
     },
-    "liga": {
+    "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
+     "value": "http://www.wikidata.org/entity/Q1797061"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Goiatuba",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q61002496"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Porto Velho Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2014-01-01T00:00:00Z"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172512"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Porto Velho",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65162331"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Azuriz Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1772650"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Pato Branco",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65164985"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Retrô Futebol Clube Brasil",
+     "xml:lang": "pt"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1761143"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Camaragibe",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65175102"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Guaporé Futebol Clube",
+     "xml:lang": "pt"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1784242"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Rolim de Moura",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6754558"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Maracanã Esporte Clube",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2005-01-01T00:00:00Z"
+    },
+    "sede": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1794732"
+    },
+    "sedeLabel": {
+     "type": "literal",
+     "value": "Maracanaú",
+     "xml:lang": "pt"
+    }
+   },
+   {
+    "clube": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7139241"
+    },
+    "clubeLabel": {
+     "type": "literal",
+     "value": "Parnahyba Sport Club",
+     "xml:lang": "pt"
+    },
+    "estadio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10277353"
+    },
+    "estadioLabel": {
+     "type": "literal",
+     "value": "Estádio Mão Santa",
+     "xml:lang": "pt"
+    },
+    "fundacao": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "1913-01-01T00:00:00Z"
     },
     "rank": {
      "type": "uri",
@@ -9762,122 +8541,22 @@
     },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2105005"
+     "value": "http://www.wikidata.org/entity/Q1643864"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Campo Maior",
+     "value": "Parnaíba",
      "xml:lang": "pt"
     }
    },
    {
     "clube": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q2868223"
+     "value": "http://www.wikidata.org/entity/Q9634103"
     },
     "clubeLabel": {
      "type": "literal",
-     "value": "Associação Atlética Coruripe",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "2003-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1796426"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Coruripe",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q3028773"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Plácido de Castro Futebol Club",
-     "xml:lang": "pt"
-    },
-    "estadio": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q10277229"
-    },
-    "estadioLabel": {
-     "type": "literal",
-     "value": "Estádio Municipal José Ferreira Lima",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1979-01-01T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "rank": {
-     "type": "uri",
-     "value": "http://wikiba.se/ontology#NormalRank"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q964075"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Plácido de Castro",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q4348411"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Penarol Atlético Clube",
-     "xml:lang": "pt"
-    },
-    "fundacao": {
-     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-     "type": "literal",
-     "value": "1947-08-08T00:00:00Z"
-    },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
-    "sede": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1750426"
-    },
-    "sedeLabel": {
-     "type": "literal",
-     "value": "Itacoatiara",
-     "xml:lang": "pt"
-    }
-   },
-   {
-    "clube": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q5170017"
-    },
-    "clubeLabel": {
-     "type": "literal",
-     "value": "Cordino Esporte Clube",
+     "value": "Associação Desportiva Iguatu",
      "xml:lang": "pt"
     },
     "fundacao": {
@@ -9885,17 +8564,13 @@
      "type": "literal",
      "value": "2010-01-01T00:00:00Z"
     },
-    "liga": {
-     "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q931513"
-    },
     "sede": {
      "type": "uri",
-     "value": "http://www.wikidata.org/entity/Q1807301"
+     "value": "http://www.wikidata.org/entity/Q931326"
     },
     "sedeLabel": {
      "type": "literal",
-     "value": "Barra do Corda",
+     "value": "Iguatu",
      "xml:lang": "pt"
     }
    }

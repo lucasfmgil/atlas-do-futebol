@@ -1,137 +1,131 @@
 qid,nome,latitude,longitude,capacidade,cidade_qid,cidade
-Q641527,Arena Amazônia,-3.083056,-60.028056,42924,Q40040,Amazonas
 Q14928349,Arena Condá,-27.1041,-52.607,22600,Q817387,Chapecó
 Q4347035,Arena da Floresta,-10.002222,-67.803889,20000,Q171612,Rio Branco
-Q16493439,Arena da Paz,-20.546276,-54.6352445,,Q168929,Campo Grande
 Q655753,Arena do Grêmio,-29.973444,-51.194403,60540,Q40269,Porto Alegre
 Q6499360,Arena Fonte Nova,-12.978819444,-38.504252777,47915,Q36947,Salvador
 Q4788896,Arena Joinville,-26.316667,-48.833611,22400,Q156819,Joinville
 Q97177489,Arena MRV,-19.930555555,-44.016111111,,Q42800,Belo Horizonte
 Q641448,Arena Pantanal,-15.604,-56.1216,42968,Q170762,Cuiabá
-Q5402120,Centro de Integração Comunitário Walter Ribeiro,-23.489556,-47.449056,13722,Q188901,Sorocaba
+Q9255144,Estádio 19 de Outubro,-28.393003,-53.918953,4500,Q194374,Ijuí
 Q9255146,Estádio Adauto Moraes,-9.42781,-40.502,12000,Q753044,Juazeiro
 Q1370676,Estádio Adelmar da Costa Carvalho,-8.062888888,-34.902888888,35020,Q48344,Recife
-Q5402061,Estádio Alberto Oliveira,-12.244583,-38.97235,16274,Q194343,Feira de Santana
+Q10276739,Estádio Alfredo de Castilho,-22.324064,-49.097611,15324,Q175,São Paulo
 Q3311998,Estádio Alfredo Jaconi,-29.162,-51.176,30519,Q110017,Caxias do Sul
-Q5401951,Estádio Aluízio Ferreira,-8.757222,-63.910556,7000,Q172512,Porto Velho
 Q5402005,Estádio Aniceto Moscoso,-22.869767,-43.337275,3314,Q8678,Rio de Janeiro
 Q10276754,Estádio Annibal Batista de Toledo,-16.82011944,-49.24548889,,,
 Q4347293,Estádio Antonio Accioly,-16.67020833,-49.28427222,8000,,
-Q48855163,Estádio Antônio Inácio de Souza,-8.28977,-35.97955,,Q622830,Caruaru
-Q10276783,Estádio Antônio Vieira Ramos,,,,Q40030,Rio Grande do Sul
-Q9255195,Estádio Armando Oliveira,-12.7169,-38.3153,10000,Q1136204,Camaçari
+Q74118097,Estádio Antônio Aquino Lopes,-9.999611111,-67.848972222,,Q171612,Rio Branco
+Q9255174,Estádio Antônio Cruz,-3.818056,-38.449167,4000,Q43463,Fortaleza
+Q18476053,Estádio Antônio Guimarães de Almeida,-20.9075,-42.030277777,,Q2007466,Tombos
+Q10276776,Estádio Antônio Magalhães Rossel,-31.33576944,-54.09564444,,Q119140,Bagé
+Q10276778,Estádio Antônio Mariz,-6.755942,-38.223253,14000,Q2011653,Sousa
+Q10276808,Estádio Arthur Tavares Melo,,,,Q40942,Pernambuco
 Q9255182,Estádio Augusto Bauer,-27.1014,-48.9161,5000,Q329488,Brusque
 Q1050224,Estádio Beira-Rio,-30.065614,-51.236086,49055,Q3401238,Praia de Belas
+Q10276821,Estádio Benito Agnelo Castellano,-22.418155938,-47.556510494,,Q175,São Paulo
 Q5401982,Estádio Bento da Silva Freitas,-31.770833,-52.3325,18000,Q109188,Pelotas
-Q5401978,Estádio Bento de Abreu Sampaio Vidal,-22.219478,-49.939406,18000,Q168929,Campo Grande
 Q2670268,Estádio Brinco de Ouro da Princesa,-22.909722,-47.043611,29130,Q171617,Campinas
-Q3030847,Estádio Bruno José Daniel,-23.669444,-46.509167,18000,Q191652,Santo André
-Q5402052,Estádio Colosso do Tapajós,-2.443853,-54.714661,19524,Q659450,Santarém
-Q5402013,Estádio Cornélio de Barros,-8.075833,-39.119444,11000,Q2102772,Salgueiro
-Q10276872,Estádio Deusdeth Melo,,,,,
-Q10276873,Estádio Diogo Francisco Gomes,,,,Q1003392,Formosa
+Q28680134,Estádio Camilo Mussi,-26.906319,-48.665569,,Q842713,Itajaí
+Q24232745,Estádio Distrital do Inamar,-23.723416666,-46.612861111,,Q175,São Paulo
 Q143064,Estádio do Café,-23.282222,-51.165,36000,Q192387,Londrina
 Q821761,Estádio do Morumbi,-23.600125,-46.720155555,120000,Q374245,Morumbi
-Q10277543,Estádio do Vale,,,15000,Q321331,Novo Hamburgo
+Q5402040,Estádio Doutor Adhemar de Barros,-21.774446,-48.170071,20287,Q626247,Araraquara
 Q10276881,Estádio Doutor Hercílio Luz,-26.908353,-48.659667,12000,Q842713,Itajaí
 Q1343230,Estádio Doutor Oswaldo Teixeira Duarte,-23.520556,-46.618333,21004,Q10344794,Pari
-Q1370663,Estádio Durival Britto e Silva,-25.439444,-49.255833,20000,Q4361,Curitiba
-Q18476082,Estádio Edson Arantes do Nascimento,-15.82668,-47.97075,,Q119158,Distrito Federal
-Q18476094,Estádio Elcyr Resende de Mendonça,-22.895439,-42.476072,,Q41428,Rio de Janeiro
+Q959705,Estádio Eliel Martins,-11.807778,-39.379167,4000,Q1794367,Riachão do Jacuípe
 Q8144188,Estádio Elmo Serejo Farias,-15.836146,-48.080657,35000,Q734609,Taguatinga
 Q9255227,Estádio Elzir Cabral,-3.708611,-38.588333,8000,Q43463,Fortaleza
 Q640421,Estádio Eládio de Barros Carvalho,-8.040556,-34.896667,19800,Q48344,Recife
-Q5402028,Estádio Engenheiro Alencar Araripe,-20.334444,-40.355833,15000,Q841222,Cariacica
 Q9255385,Estádio Engenheiro Luthero Lopes,-16.457782,-54.600236,18000,Q983714,Rondonópolis
 Q4405503,Estádio Estadual Lourival Baptista,-10.926667,-37.049167,14000,Q170578,Aracaju
 Q4841281,Estádio Evandro Almeida,-1.445,-48.465833,17518,Q12829733,Belém
+Q955522,Estádio Flamarion Vasconcelos,2.83139,-60.6606,10000,Q181056,Boa Vista
 Q5402002,Estádio Francisco Stédile,-29.165,-51.196667,30802,Q40030,Rio Grande do Sul
 Q4347558,Estádio Francisco Vasques,-1.418611,-48.445556,5000,,
-Q5302299,Estádio Fredis Saldivar,-22.244167,-54.781944,30000,Q651874,Dourados
 Q9255395,Estádio Frei Epifânio D'Abadia,-5.52530556,-47.48847222,10000,Q504755,Imperatriz
 Q9255254,Estádio Genervino da Fonseca,-18.167289,-47.953081,10000,Q35135,Catalão
-Q10276971,Estádio Gentil Valério,,,,Q1646975,Ariquemes
 Q9255258,Estádio Germano Krüger,-25.116239,-50.156622,13000,Q242906,Ponta Grossa
-Q9255268,Estádio Governador Alberto Tavares Silva,-5.116,-42.793,44200,Q165341,Teresina
-Q975748,Estádio Governador Ernani Sátyro,-7.253889,-35.880833,35000,Q193016,Campina Grande
+Q5402039,Estádio Giulite Coutinho,-22.795278,-43.419722,16000,Q984780,Mesquita
 Q1309033,Estádio Governador João Castelo,-2.548611,-44.259722,40000,Q28441,São Luís
 Q910370,Estádio Governador Magalhães Pinto,-19.865833,-43.970833,66658,Q42800,Belo Horizonte
 Q958185,Estádio Governador Plácido Castelo,-3.807267,-38.522481,57876,Q43463,Fortaleza
 Q4347592,Estádio Gustavo Paiva,-9.6378,-35.747708,4000,Q168888,Maceió
 Q219506,Estádio Heriberto Hülse,-28.684167,-49.3675,19300,Q1439157,Criciúma
-Q10276998,Estádio Iberê Ferreira de Souza,,,,Q43255,Rio Grande do Norte
 Q5402046,Estádio Ismael Benigno,-3.121944,-60.037778,16000,Q40040,Amazonas
-Q10277012,Estádio Janguito Malucelli,-25.4312,-49.31868889,,Q4361,Curitiba
+Q11697182,Estádio Joaquim Portugal,-21.127528,-44.243408,,Q740965,São João del-Rei
 Q5402063,Estádio Jonas Duarte,-16.346499,-48.955584,20000,Q223422,Anápolis
+Q10277026,Estádio Jorge Ismael de Biasi,-21.466880631,-49.232135227,,Q175,São Paulo
 Q155174,Estádio Jornalista Mário Filho,-22.912222222,-43.230277777,78838,Q2712903,Maracanã
 Q4733759,Estádio José Américo de Almeida Filho,-7.1675,-34.872778,40000,Q167436,João Pessoa
 Q5402069,Estádio José de Melo,-9.970278,-67.8075,8000,Q171612,Rio Branco
 Q741064,Estádio José do Rego Maciel,-8.026711,-34.891175,60044,Q48344,Recife
 Q510575,Estádio José Fragelli,-15.595333333,-56.098666666,40000,Q170762,Cuiabá
-Q19710336,Estádio José Olívio Soares,-21.006667,-40.829167,,Q1806710,Itapemirim
+Q9255300,Estádio José Mammoud Abbas,-18.84941111,-41.94107222,15000,Q462218,Governador Valadares
+Q10277051,Estádio José Olímpio da Rocha,-18.98666667,-40.73944444,,Q1982827,Águia Branca
+Q3321545,Estádio João Hora de Oliveira,-10.92333333,-37.07222222,10000,Q170578,Aracaju
 Q6723359,Estádio João Machado,-5.82562,-35.2138,45000,Q10315709,Lagoa Nova
 Q9255315,Estádio João Ribeiro,-6.342914,-47.427872,6000,Q587927,Tocantinópolis
-Q9255419,Estádio Justiniano de Mello e Silva,-19.53888889,-40.63888889,12000,,
+Q9255421,Estádio Juca Sampaio,,,8000,Q40885,Alagoas
+Q10277085,Estádio Jurandir Elias,-19.94861111,-44.23666667,,Q737644,Betim
+Q10277090,Estádio Jânio Moraes,-24.254675,-43.76948889,,Q41428,Rio de Janeiro
 Q5402068,Estádio Kléber Andrade,-20.332778,-40.385278,45000,Q841222,Cariacica
-Q9255325,Estádio Leonardo Nogueira,-5.18555556,-37.35694444,25000,Q43255,Rio Grande do Norte
 Q10277100,Estádio Leôncio de Souza Miranda,-7.225655404,-48.254547645,,Q625279,Araguaína
 Q9255328,Estádio Leônidas Sodré de Castro,-1.444008,-48.462958,20000,Q12829733,Belém
+Q6552590,Estádio Lindolfo Monteiro,-5.084590085,-42.820792626,12760,Q165341,Teresina
 Q18476130,Estádio Lourival Gomes de Almeida,,,,Q653716,Saquarema
 Q9255334,Estádio Luiz José de Lacerda,-8.278611,-35.973056,30000,Q622830,Caruaru
+Q10277110,Estádio Luiz Saraiva Vieira,,,,Q2011871,Ivinhema
 Q3495715,Estádio Luso-Brasileiro,-22.801636,-43.207775,4400,Q8678,Rio de Janeiro
 Q1327235,Estádio Major Antônio Couto Pereira,-25.421111,-49.2595,34872,Q4361,Curitiba
 Q10277121,Estádio Major José Levy Sobrinho,-22.555294,-47.385042,23475,Q841241,Limeira
 Q176157,Estádio Manoel Barradas,-12.917926,-38.428117,35632,Q36947,Salvador
-Q18476135,Estádio Manoel Dantas Barretto,-5.6496,-35.45917,,Q43255,Rio Grande do Norte
-Q10277125,Estádio Manoel Moreira Sobrinho,-18.72222222,-39.85555556,,Q1763574,São Mateus
 Q9255342,Estádio Maria de Lourdes Abadia,-15.827928,-48.110333,5000,Q1002818,Ceilândia
 Q9296368,Estádio Maria Lamas Farache,-5.8894,-35.1801,18000,Q131620,Natal
-Q5402099,Estádio Mauro Sampaio,-7.2242,-39.3178,16000,Q817227,Juazeiro do Norte
 Q8069681,Estádio Milton Corrêa,,,3100,Q180215,Macapá
 Q691270,Estádio Moisés Lucarelli,-22.913611,-47.051389,19728,Q171617,Campinas
 Q10277149,Estádio Monumental do Sesi,,,,Q155557,Blumenau
-Q5402000,Estádio Municipal Castor Cifuentes,-19.9875,-43.844722222,15000,Q1642662,Nova Lima
+Q9255173,Estádio Municipal Antônio de Figueiredo Carneiro,-12.1403,-38.4152,18000,Q22050101,Alagoinhas
+Q18476159,Estádio Municipal Carlos Zamith,-3.1225,-60.034,,Q40040,Amazonas
 Q9255376,Estádio Municipal Coaracy da Mata Fonseca,-9.747667,-36.666806,17000,Q40885,Alagoas
-Q10277348,Estádio Municipal dos Amaros,-21.59175,-48.80502,16143,Q745307,Itápolis
-Q9255264,Estádio Municipal Glicério Marques,,,,Q180215,Macapá
-Q10277229,Estádio Municipal José Ferreira Lima,,,,,
+Q5402138,Estádio Municipal Doutor Novelli Júnior,-23.280554,-47.288083,18000,Q175,São Paulo
+Q10277200,Estádio Municipal Doutor Tancredo Neves,,,,Q478818,São José dos Pinhais
+Q56349392,Estádio Municipal Felipe Raulino,-5.037970425,-42.445382122,,Q22060469,Altos
+Q9255402,Estádio Municipal Irmão Gino Maria Rossi,-22.251389,-45.921667,25000,Q949798,Pouso Alegre
 Q10277233,Estádio Municipal José Maria de Campos Maia,-20.82239167,-49.50642222,,Q175,São Paulo
 Q1370705,Estádio Municipal João Havelange,-18.913889,-48.2325,53350,Q194328,Uberlândia
-Q9296890,Estádio Municipal Juscelino Kubitschek,-18.408611,-49.243611,33000,Q193350,Itumbiara
 Q9255442,Estádio Municipal Olímpico Albino Turbay,,,8000,Q1803580,Cianorte
 Q10277269,Estádio Municipal Passo das Emas,-13.0744,-55.9242,10000,Q2012618,Lucas do Rio Verde
-Q6814167,Estádio Municipal Prefeito Dilzon Luiz de Melo,-21.57,-45.414167,15471,Q983524,Varginha
-Q5402111,Estádio Municipal Professor Dario Rodrigues Leite,-22.8072,-45.1853,15769,Q905157,Guaratinguetá
-Q5402116,Estádio Municipal Radialista Mario Helênio,-21.7875,-43.378056,31863,Q193019,Juiz de Fora
-Q10277296,Estádio Municipal Tenente Carriço,,,,Q175,São Paulo
 Q9255477,Estádio Municipal Zinho de Oliveira,-5.351944,-49.138333,4500,Q509818,Marabá
 Q606803,Estádio Mário Celso Petraglia,-25.448333,-49.276944,42372,Q4361,Curitiba
-Q9255494,Estádio Mário Pessoa,-14.790639,-39.034119,10000,Q373705,Ilhéus
+Q10277353,Estádio Mão Santa,,,,,
 Q5402133,Estádio Nabi Abi Chedid,-22.965414,-46.536936,21209,Q897232,Bragança Paulista
 Q336088,Estádio Nacional de Brasília Mané Garrincha,-15.7835,-47.899164,69910,Q2844,Brasília
 Q17489,Estádio Nilton Santos,-22.893172,-43.292269,46931,Q8678,Rio de Janeiro
 Q5402140,Estádio Olímpico Colosso da Lagoa,-27.651011,-52.265039,30000,Q642088,Erechim
-Q5402144,Estádio Olímpico Pedro Ludovico,-16.670833,-49.2625,10000,Q83189,Goiânia
+Q5402146,Estádio Olímpico Regional Arnaldo Busatto,-24.975015,-53.502538,28125,Q205681,Cascavel
 Q1370730,Estádio Orlando Scarpelli,-27.585556,-48.586667,19584,Q132997,Florianópolis
 Q9255514,Estádio Passo d'Areia,-30.006667,-51.173611,8000,Q40269,Porto Alegre
+Q9255515,Estádio Paulo Barreto de Menezes,-10.921389,-37.672222,6000,Q2288052,Lagarto
+Q957258,Estádio Perpétuo Corrêa Lima,-6.900833,-38.566111,12000,Q1808637,Cajazeiras
 Q9255525,Estádio Presidente Emílio Garrastazu Médici,-10.688333,-37.431944,12000,Q1784050,Itabaiana
 Q10277413,Estádio Presidente Vargas,-3.745833,-38.536667,20600,Q43463,Fortaleza
 Q4347312,Estádio Presidente Vargas,-7.22777778,-35.89472222,10000,Q193016,Campina Grande
-Q56350603,Estádio Professor Jodilton Souza,,,7000,Q194343,Feira de Santana
-Q5402090,Estádio Proletário Guilherme da Silveira,-22.872497,-43.456575,9564,Q2419968,Bangu
+Q10277414,Estádio Primeiro de Maio (São Bernardo do Campo),-23.699944444,-46.556388888,,Q175,São Paulo
+Q10277418,Estádio Raimundo Ribeiro de Souza,2.81878,-60.7209,3300,Q181056,Boa Vista
 Q909851,Estádio Raimundo Sampaio,-19.908333,-43.917778,23018,Q42800,Belo Horizonte
 Q1370657,Estádio Raulino de Oliveira,-22.508336,-44.096928,21000,Q276176,Volta Redonda
 Q5402169,Estádio Rei Pelé,-9.670556,-35.759167,20551,Q168888,Maceió
-Q5402161,Estádio Romário de Souza Faria,-22.585503,-43.305108,10000,Q193021,Duque de Caxias
+Q10277429,Estádio Roberto Gomes Pedrosa,,,,Q175,São Paulo
 Q9255536,Estádio Salvador Venâncio da Costa,-20.316111,-40.308333,10000,Q168376,Vitória
 Q5402167,Estádio Santa Cruz,-21.2025,-47.789167,31527,Q188892,Ribeirão Preto
 Q924172,Estádio Serra Dourada,-16.698889,-49.233889,54084,Q83189,Goiânia
+Q3309154,Estádio Universitário Pedro Pedrossian,-20.501389,-54.609722,45000,Q168929,Campo Grande
 Q741755,Estádio Urbano Caldeira,-23.951111,-46.338889,16068,Q10390648,Vila Belmiro
-Q3206405,Estádio Vail Chaves,-22.439642,-46.962561,19900,Q600310,Mogi Mirim
+Q10277472,Estádio Valter Lacerda,-3.832126,-38.488509,,Q43463,Fortaleza
 Q721419,Estádio Vasco da Gama,-22.890916666,-43.228252777,25000,Q8678,Rio de Janeiro
-Q10277484,Estádio Vidal Ramos Júnior,,,,Q762009,Lages
-Q10277496,Estádio Walter Lira,,,,,
-Q5402187,Estádio Zequinha Roriz,-16.2466,-47.9411,22000,Q956017,Luziânia
+Q379306,Estádio Vivaldo Lima,-3.083056,-60.028056,46000,Q40040,Amazonas
+Q388816,Estádio Walmir Campelo Bezerra,-16.0125,-48.062222,20000,Q93572,Gama
+Q10277505,Estádio Zico Brandão,-16.37274722,-49.49316944,,,
 Q1362236,Neo Química Arena,-23.545555555,-46.474,47252,Q6094072,Itaquera
 Q4788902,Nubank Parque,-23.527556,-46.678417,43713,Q4863126,Barra Funda
 Q1370775,Ressacada,-27.666389,-48.531667,17800,Q132997,Florianópolis
