@@ -2,7 +2,7 @@
 
 Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e sua geografia.
 
-> Status: fundação do projeto. O mapa ainda não foi implementado.
+> Status: fase 2 — primeiro mapa interativo (Leaflet) com os clubes das Séries A–C de 2027.
 
 ## Estrutura
 
@@ -35,6 +35,14 @@ Validar os dados contra o esquema congelado ([docs/esquema-dados.md](docs/esquem
 ```powershell
 python src/validar_dados.py
 ```
+
+Gerar o mapa interativo e o GeoJSON em `output/`:
+
+```powershell
+python src/gerar_mapa.py
+```
+
+Depois abra `output/mapa_2027.html` no navegador. Clubes que ainda não entram no mapa estão em [docs/pendencias.md](docs/pendencias.md).
 
 ## Requisitos
 

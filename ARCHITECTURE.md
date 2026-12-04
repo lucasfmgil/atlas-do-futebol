@@ -22,7 +22,7 @@ Wikidata (SPARQL) ──► data/raw/ (JSON original)
 | Tema              | Decisão          |
 |-------------------|------------------|
 | Linguagem         | Python 3.12+     |
-| Biblioteca de mapa| **A definir** (fase 2) |
+| Biblioteca de mapa| Leaflet 1.9.4 (via unpkg), mapa de fundo OpenStreetMap; HTML estático gerado por `src/gerar_mapa.py` com o GeoJSON embutido |
 | Fonte principal de dados | Wikidata (CC0), via SPARQL |
 | Formato de dados  | CSV em `data/processed/` (editável, revisável); GeoJSON gerado em `output/` |
 | Identificador     | QID do Wikidata (ex.: `Q508440`) em todas as entidades |

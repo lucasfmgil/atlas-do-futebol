@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project state
 
-Atlas do Futebol is an open source project to map world football (clubs, stadiums, leagues and their geography). It is in **Phase 1 (data)**. There are no external dependencies and no lint or test setup yet; the map has not been implemented (Phase 2). Do not invent commands; add them here once they exist.
+Atlas do Futebol is an open source project to map world football (clubs, stadiums, leagues and their geography). It is in **Phase 2 (first map)**. There are no external dependencies (stdlib only) and no lint or test setup yet. Do not invent commands; add them here once they exist.
 
 The project name is **Atlas do Futebol** (repo `lucasfmgil/atlas-do-futebol`). Keep the name in Portuguese — never translate it to English.
 
@@ -16,6 +16,7 @@ The user communicates in Portuguese (pt-BR); project documents are written in Po
 python src/extrair_wikidata.py        # latest season in data/curadoria/ (currently 2027)
 python src/extrair_wikidata.py 2026   # a specific season
 python src/validar_dados.py            # checks data against the frozen schema; exit 1 on error
+python src/gerar_mapa.py               # writes output/clubes_<ano>.geojson and output/mapa_<ano>.html
 ```
 
 **The data schema is frozen (v1.0, `docs/esquema-dados.md`).** Don't add, rename, remove or reorder columns without bumping the schema version, updating `src/validar_dados.py`, and logging it in the doc's history table. Run the validator after any data change. Integrity status: `docs/relatorio-integridade-2027.md`.
@@ -32,12 +33,19 @@ Uses only the standard library. Output is sorted so reruns produce minimal diffs
 - Known data gaps: some clubs have no current venue in Wikidata and some stadiums lack coordinates (2027 A–C: 61/64 clubs mappable); some stadiums' `cidade` is a state because `P131` points there.
 - New season: add `data/curadoria/divisoes_<ano>.csv`; the script picks the latest file by name. `data/processed/` holds only the season last extracted.
 
+## Map
+
+- `src/gerar_mapa.py` reads only `data/processed/` and writes to `output/` (git-ignored). The GeoJSON is embedded in the HTML so the file opens without a server; coordinates are the stadium's. Clubs without stadium/coordinates are left out and listed in `docs/pendencias.md`.
+- Shared stadiums are offset only on screen (~8 px); the GeoJSON keeps the true coordinates.
+- GeoJSON properties are not part of the frozen schema yet.
+
 ## Living documents — keep them in sync
 
 - `ROADMAP.md` — phases (0 Fundação → 1 Dados → 2 Primeiro mapa → 3 Publicação).
-- `ARCHITECTURE.md` — technical decisions. Decided: Wikidata (CC0) as main source, CSV in `data/processed/` + generated GeoJSON, Wikidata QID as entity id, `venv` + `requirements.txt`, code MIT, data CC BY 4.0, initial scope Brazil Séries A–D. Still **A definir**: map library (Phase 2). Don't pick open items silently; propose and record the decision there.
+- `ARCHITECTURE.md` — technical decisions. Decided: Wikidata (CC0) as main source, CSV in `data/processed/` + generated GeoJSON, Wikidata QID as entity id, `venv` + `requirements.txt`, code MIT, data CC BY 4.0, initial scope Brazil Séries A–D. Map: Leaflet 1.9.4 + OSM tiles. Don't pick open items silently; propose and record the decision there.
 - Data sourcing rules: OpenStreetMap data would force ODbL on derived data; Wikipedia text is CC BY-SA; scraping sites like Transfermarkt/Sofascore is off-limits.
 - `TASKS.md` — current task list; update it when finishing or starting work.
+- `docs/pendencias.md` — clubs left off the map and open issues for the final map.
 
 ## Intended architecture
 

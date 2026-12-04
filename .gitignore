@@ -13,6 +13,10 @@ venv/
 output/*
 !output/.gitkeep
 
+# Configuração local do Claude Code
+.claude/settings.local.json
+.claude/launch.json
+
 # Editores / SO
 .vscode/*
 !.vscode/extensions.json

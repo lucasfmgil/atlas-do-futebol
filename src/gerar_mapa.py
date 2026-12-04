@@ -1,0 +1,217 @@
+"""Gera o mapa interativo (Leaflet) e o GeoJSON dos clubes a partir de data/processed/.
+
+Uso:
+    python src/gerar_mapa.py
+
+Gera (em output/, não versionado):
+    output/clubes_<temporada>.geojson   um ponto por clube pronto para o mapa (coordenadas do estádio)
+    output/mapa_<temporada>.html        mapa Leaflet; o GeoJSON vai embutido, então abre direto no navegador
+
+Clubes sem estádio ou sem coordenadas ficam fora e são listados na saída
+(e registrados em docs/pendencias.md).
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+PROCESSED = RAIZ / "data" / "processed"
+OUTPUT = RAIZ / "output"
+
+LEAFLET = "1.9.4"
+CORES = {"A": "#1b7f3b", "B": "#1f5fbf", "C": "#d9822b", "D": "#8a4fbf"}
+
+
+def ler(nome: str) -> list[dict]:
+    with (PROCESSED / nome).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def montar_geojson() -> tuple[dict, list[dict]]:
+    clubes = ler("clubes.csv")
+    estadios = {e["qid"]: e for e in ler("estadios.csv")}
+    ligas = {l["serie"]: l for l in ler("ligas.csv")}
+
+    features, fora = [], []
+    for c in clubes:
+        e = estadios.get(c["estadio_qid"])
+        if not e or not e["latitude"]:
+            fora.append(c)
+            continue
+        features.append({
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                # GeoJSON usa [longitude, latitude]; 6 casas decimais ≈ 0,1 m
+                "coordinates": [round(float(e["longitude"]), 6), round(float(e["latitude"]), 6)],
+            },
+            "properties": {
+                "qid": c["qid"],
+                "cbf_id": c["cbf_id"],
+                "nome": c["nome"],
+                "nome_cbf": c["nome_cbf"],
+                "serie": c["serie"],
+                "liga": ligas.get(c["serie"], {}).get("nome", ""),
+                "temporada": c["temporada"],
+                "movimento": c["movimento"],
+                "uf": c["uf"],
+                "cidade": c["cidade"],
+                "fundacao": c["fundacao"],
+                "estadio_qid": e["qid"],
+                "estadio": e["nome"],
+                "capacidade": int(e["capacidade"]) if e["capacidade"] else None,
+            },
+        })
+    features.sort(key=lambda f: (f["properties"]["serie"], f["properties"]["nome_cbf"].casefold()))
+    temporada = clubes[0]["temporada"] if clubes else ""
+    return {"type": "FeatureCollection", "name": f"clubes_{temporada}", "features": features}, fora
+
+
+HTML = """<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas do Futebol — __TEMPORADA__</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@__LEAFLET__/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@__LEAFLET__/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<style>
+  html, body { height: 100%; margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #mapa { height: 100%; }
+  .titulo { background: #fff; padding: 8px 12px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+  .titulo h1 { font-size: 16px; margin: 0; }
+  .titulo p { font-size: 12px; margin: 2px 0 0; color: #555; }
+  .legenda { background: #fff; padding: 8px 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.3); font-size: 13px; line-height: 1.6; }
+  .legenda i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; border: 1px solid #333; }
+  .popup h2 { font-size: 15px; margin: 0 0 2px; }
+  .popup .oficial { color: #555; font-size: 12px; margin-bottom: 6px; }
+  .popup table { font-size: 12px; border-collapse: collapse; }
+  .popup td { padding: 1px 6px 1px 0; vertical-align: top; }
+  .popup td:first-child { color: #666; }
+  .popup .mov { font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="mapa"></div>
+<script>
+const DADOS = __GEOJSON__;
+const CORES = __CORES__;
+const FORA = __FORA__;
+
+const mapa = L.map("mapa", { preferCanvas: true }).setView([-14.5, -52], 4);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 18,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Dados: <a href="https://www.wikidata.org">Wikidata</a> (CC0), CBF',
+}).addTo(mapa);
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function popup(p) {
+  const linhas = [
+    ["Série", esc(p.serie)],
+    ["Cidade", `${esc(p.cidade)} (${esc(p.uf)})`],
+    ["Estádio", esc(p.estadio)],
+    ["Capacidade", p.capacidade ? p.capacidade.toLocaleString("pt-BR") : "—"],
+    ["Fundação", esc(p.fundacao) || "—"],
+  ];
+  if (p.movimento && p.movimento !== "permanece") linhas.unshift(["Em " + esc(p.temporada), `<span class="mov">${esc(p.movimento)}</span>`]);
+  const wd = p.qid ? `<a href="https://www.wikidata.org/wiki/${esc(p.qid)}" target="_blank" rel="noopener">Wikidata</a>` : "";
+  return `<div class="popup"><h2>${esc(p.nome_cbf)}</h2><div class="oficial">${esc(p.nome)}</div>
+    <table>${linhas.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("")}</table>${wd}</div>`;
+}
+
+// Estádios compartilhados: os pontos são afastados só na tela, em círculo de ~8 px.
+// O GeoJSON mantém a coordenada real do estádio.
+const porEstadio = {};
+DADOS.features.forEach(f => (porEstadio[f.properties.estadio_qid] ||= []).push(f));
+
+const camadas = {};
+Object.keys(CORES).forEach(s => { camadas[s] = L.layerGroup(); });
+
+DADOS.features.forEach(f => {
+  const p = f.properties;
+  const [lon, lat] = f.geometry.coordinates;
+  const grupo = porEstadio[p.estadio_qid];
+  const i = grupo.indexOf(f), n = grupo.length;
+  const m = L.circleMarker([lat, lon], {
+    radius: 7, color: "#222", weight: 1, fillColor: CORES[p.serie], fillOpacity: 0.9,
+  }).bindPopup(popup(p)).bindTooltip(`${esc(p.nome_cbf)} (${esc(p.uf)})`);
+  if (n > 1) {
+    const ang = 2 * Math.PI * i / n;
+    m.options.desloc = [Math.cos(ang) * 8, Math.sin(ang) * 8];
+  }
+  camadas[p.serie]?.addLayer(m);
+});
+
+function reposicionar() {
+  Object.values(camadas).forEach(g => g.eachLayer(m => {
+    if (!m.options.desloc) return;
+    m._base ||= m.getLatLng();
+    const pt = mapa.latLngToLayerPoint(m._base).add(m.options.desloc);
+    m.setLatLng(mapa.layerPointToLatLng(pt));
+  }));
+}
+mapa.on("zoomend", reposicionar);
+
+const series = [...new Set(DADOS.features.map(f => f.properties.serie))].sort();
+const controle = {};
+series.forEach(s => {
+  const qtd = DADOS.features.filter(f => f.properties.serie === s).length;
+  camadas[s].addTo(mapa);
+  controle[`<i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${CORES[s]};border:1px solid #333"></i> Série ${s} (${qtd})`] = camadas[s];
+});
+L.control.layers(null, controle, { collapsed: false, position: "topright" }).addTo(mapa);
+const limites = L.latLngBounds(DADOS.features.map(f => [f.geometry.coordinates[1], f.geometry.coordinates[0]]));
+if (limites.isValid()) mapa.fitBounds(limites, { padding: [30, 30] });
+reposicionar();
+
+const titulo = L.control({ position: "topleft" });
+titulo.onAdd = () => {
+  const d = L.DomUtil.create("div", "titulo");
+  d.innerHTML = `<h1>Atlas do Futebol — ${esc(DADOS.features[0]?.properties.temporada)}</h1>
+    <p>${DADOS.features.length} clubes no mapa · ${FORA.length} pendentes sem estádio</p>`;
+  return d;
+};
+titulo.addTo(mapa);
+mapa.zoomControl.setPosition("bottomright");
+</script>
+</body>
+</html>
+"""
+
+
+def main() -> int:
+    geojson, fora = montar_geojson()
+    temporada = geojson["name"].split("_")[-1]
+    OUTPUT.mkdir(exist_ok=True)
+
+    caminho_geo = OUTPUT / f"clubes_{temporada}.geojson"
+    caminho_geo.write_text(json.dumps(geojson, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+    fora_lista = [{"nome_cbf": c["nome_cbf"], "serie": c["serie"], "qid": c["qid"]} for c in fora]
+    html = (HTML
+            .replace("__LEAFLET__", LEAFLET)
+            .replace("__TEMPORADA__", temporada)
+            .replace("__GEOJSON__", json.dumps(geojson, ensure_ascii=False).replace("</", "<\\/"))
+            .replace("__CORES__", json.dumps(CORES))
+            .replace("__FORA__", json.dumps(fora_lista, ensure_ascii=False).replace("</", "<\\/")))
+    caminho_html = OUTPUT / f"mapa_{temporada}.html"
+    caminho_html.write_text(html, encoding="utf-8", newline="\n")
+
+    print(f"{len(geojson['features'])} clubes no mapa; {len(fora)} fora:")
+    for c in fora:
+        print(f"  - {c['nome_cbf']} (Série {c['serie']}, {c['qid'] or 'sem QID'})")
+    print(f"Gerados: {caminho_geo.relative_to(RAIZ)} e {caminho_html.relative_to(RAIZ)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

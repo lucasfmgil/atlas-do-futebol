@@ -7,7 +7,7 @@
 - [x] Repositório público no GitHub
 - [x] Escolher licença (código: MIT)
 
-## Fase 1 — Dados (atual)
+## Fase 1 — Dados
 - [x] Definir fontes de dados: Wikidata (CC0) como principal
 - [x] Definir formato: CSV em `data/processed/`, GeoJSON gerado em `output/`
 - [x] Definir licença dos dados: CC BY 4.0
@@ -18,8 +18,11 @@
 - [x] Relatório de integridade e esquema dos dados congelado (v1.0)
 - [ ] Revisão manual dos dados do Brasil
 
-## Fase 2 — Primeiro mapa
-- Gerar um mapa estático/interativo em `output/`
+## Fase 2 — Primeiro mapa (atual)
+- [x] Escolher a biblioteca: Leaflet
+- [x] GeoJSON e mapa interativo em `output/` (61 de 64 clubes de 2027)
+- [ ] Resolver os 3 clubes sem estádio
+- [ ] Nome de exibição e regra visual para estádios compartilhados
 
 ## Fase 3 — Publicação
 - Documentação, contribuição e site do projeto
