@@ -30,6 +30,12 @@ python src/extrair_wikidata.py
 
 Lê `data/curadoria/divisoes_<ano>.csv` (clubes de cada série, conferidos com as tabelas e regulamentos da CBF; `python src/extrair_wikidata.py 2026` usa a temporada 2026) e gera `data/raw/wikidata_clubes_br.json` e os CSVs em `data/processed/` (`clubes.csv`, `estadios.csv`, `ligas.csv`).
 
+Validar os dados contra o esquema congelado ([docs/esquema-dados.md](docs/esquema-dados.md)):
+
+```powershell
+python src/validar_dados.py
+```
+
 ## Requisitos
 
 - Git

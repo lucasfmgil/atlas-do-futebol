@@ -15,7 +15,10 @@ The user communicates in Portuguese (pt-BR); project documents are written in Po
 ```powershell
 python src/extrair_wikidata.py        # latest season in data/curadoria/ (currently 2027)
 python src/extrair_wikidata.py 2026   # a specific season
+python src/validar_dados.py            # checks data against the frozen schema; exit 1 on error
 ```
+
+**The data schema is frozen (v1.0, `docs/esquema-dados.md`).** Don't add, rename, remove or reorder columns without bumping the schema version, updating `src/validar_dados.py`, and logging it in the doc's history table. Run the validator after any data change. Integrity status: `docs/relatorio-integridade-2027.md`.
 
 Uses only the standard library. Output is sorted so reruns produce minimal diffs; Wikidata edits upstream still change the data.
 

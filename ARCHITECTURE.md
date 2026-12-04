@@ -53,6 +53,8 @@ Wikidata (SPARQL) ──► data/raw/ (JSON original)
 
 ## Convenções
 
+- O esquema dos dados está congelado na versão 1.0 (`docs/esquema-dados.md`) e é verificado por `src/validar_dados.py`.
+
 - `output/` é gerado e não entra no Git.
 - `data/raw/` guarda a resposta original da fonte, para reprodutibilidade.
 - Dados grandes ou com licença restrita não entram em `data/` sem revisão.
