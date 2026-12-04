@@ -35,6 +35,7 @@ Apresentação completa: [docs/apresentacao.md](docs/apresentacao.md).
 - [ROADMAP.md](ROADMAP.md) — fases do projeto
 - [ARCHITECTURE.md](ARCHITECTURE.md) — decisões técnicas
 - [TASKS.md](TASKS.md) — tarefas em andamento
+- [CONTRIBUTING.md](CONTRIBUTING.md) — como contribuir
 
 ## Como usar
 
