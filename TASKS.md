@@ -1,13 +1,13 @@
 # Tarefas
 
 ## Em andamento
-- [ ] Revisar os 8 clubes marcados com `revisar=sim` em `data/curadoria/divisoes_2026.csv`
+- [ ] Confirmar o 6º promovido da Série D 2026 (Goiatuba x São José, decidido por melhor campanha)
 
 ## Próximas
-- [ ] Conferir `uf` e `cidade` da curadoria (preenchidos à mão)
-- [ ] 15 clubes sem estádio atual no Wikidata
-- [ ] 10 estádios sem coordenadas
-- [ ] 4 clubes sem item no Wikidata (IAPE, Tirol, Laguna, Abecat)
+- [ ] Série D 2027: montar a curadoria quando a CBF divulgar os participantes
+- [ ] 3 clubes de 2027 sem estádio atual no Wikidata (Maringá, Floresta, Goiatuba)
+- [ ] Conferir `uf` e `cidade` das Séries A–C (preenchidos à mão)
+- [ ] Série D 2026: 7 linhas com `revisar=sim` (6 sem item no Wikidata, Serra Branca)
 - [ ] Corrigir `cidade` de estádios em que o Wikidata aponta o estado
 
 ## Concluídas
@@ -20,3 +20,5 @@
 - [x] Fase 1: fontes (Wikidata), formato (CSV + GeoJSON) e licença dos dados (CC BY 4.0)
 - [x] Script `src/extrair_wikidata.py`: 152 clubes, 136 estádios
 - [x] Curadoria 2026: 156 clubes das Séries A–D (CBF), 152 ligados ao Wikidata; 126 com coordenadas
+- [x] Revisão da Série D 2026 pelo REC (Anexo A): Sampaio, Operário-MT, Cascavel confirmados; Porto Seguro (BA), Maricá e Abecat corrigidos
+- [x] Curadoria 2027 (Séries A–C, 64 clubes) com acessos e rebaixamentos de 2026; 61 com coordenadas

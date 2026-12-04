@@ -13,19 +13,21 @@ The user communicates in Portuguese (pt-BR); project documents are written in Po
 ## Commands
 
 ```powershell
-python src/extrair_wikidata.py   # reads data/curadoria/, queries Wikidata, rewrites data/raw/ and data/processed/
+python src/extrair_wikidata.py        # latest season in data/curadoria/ (currently 2027)
+python src/extrair_wikidata.py 2026   # a specific season
 ```
 
 Uses only the standard library. Output is sorted so reruns produce minimal diffs; Wikidata edits upstream still change the data.
 
 ## Data pipeline
 
-- **Scope comes from curation, attributes from Wikidata.** `data/curadoria/divisoes_2026.csv` is the hand-curated list of 2026 Série A–D clubs (from the CBF standings pages), each mapped to a Wikidata QID. It's the source of truth for which clubs exist and their `serie`; `uf` and `cidade` were filled in manually. Rows with `revisar=sim` are uncertain mappings; a blank `wikidata_qid` means the club has no Wikidata item.
+- **Scope comes from curation, attributes from Wikidata.** `data/curadoria/divisoes_<ano>.csv` is the hand-curated list of clubs per season, each mapped to a Wikidata QID; it's the source of truth for which clubs exist and their `serie`. `divisoes_2026.csv` = 2026 Séries A–D as played (CBF standings; Série D names/UF checked against the REC Anexo A). `divisoes_2027.csv` = 2027 Séries A–C derived from 2026 final standings + promotion/relegation rules (`movimento` column); Série D 2027 is not included because its participants come from state championships and CBF hadn't published them. Rows with `revisar=sim` are uncertain; a blank `wikidata_qid` means no Wikidata item.
+- 2026 promotion/relegation rules (CBF RECs): A drops 4 (art. 8); B promotes top 2 + 2 playoff winners, drops 4 (art. 5); C promotes top 2 of each 2nd-phase group, drops only 2 (arts. 5, 42); D promotes 4 semifinalists + 2 playoff winners (art. 6). So Série C 2027 has 24 clubs.
 - Wikidata's league property (`P118`) mixes current and past leagues and season items (`P3450`) have no participants (`P1923`) — don't derive divisions from Wikidata.
 - `src/extrair_wikidata.py` runs one SPARQL query (POST, `VALUES` over the curated QIDs) for label, founding (`P571`), HQ (`P159`), current home venue (`P115` without end date `P582`), coordinates (`P625`), capacity (`P1083`) and location (`P131`).
 - `data/raw/wikidata_clubes_br.json` is the raw response; `data/processed/{clubes,estadios,ligas}.csv` are derived from it plus the curation. `clubes.csv` has one row per curated club (also those without a QID), referencing stadiums by `estadio_qid`; `ligas.csv` maps `serie` letter → league QID.
-- Known data gaps: some clubs have no current venue in Wikidata and some stadiums lack coordinates (126/156 clubs are mappable); some stadiums' `cidade` is a state because `P131` points there.
-- New season: add `data/curadoria/divisoes_<ano>.csv` and point `CURADORIA` in the script at it.
+- Known data gaps: some clubs have no current venue in Wikidata and some stadiums lack coordinates (2027 A–C: 61/64 clubs mappable); some stadiums' `cidade` is a state because `P131` points there.
+- New season: add `data/curadoria/divisoes_<ano>.csv`; the script picks the latest file by name. `data/processed/` holds only the season last extracted.
 
 ## Living documents — keep them in sync
 

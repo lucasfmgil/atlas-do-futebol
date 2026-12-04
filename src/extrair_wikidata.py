@@ -1,10 +1,11 @@
 """Extrai do Wikidata os dados dos clubes da lista de curadoria (Brasil, Séries A–D).
 
 Uso:
-    python src/extrair_wikidata.py
+    python src/extrair_wikidata.py          # usa a temporada mais recente em data/curadoria/
+    python src/extrair_wikidata.py 2026     # usa data/curadoria/divisoes_2026.csv
 
 Lê:
-    data/curadoria/divisoes_2026.csv   clubes da temporada, conferidos com a CBF, com o QID do Wikidata
+    data/curadoria/divisoes_<ano>.csv  clubes da temporada, conferidos com a CBF, com o QID do Wikidata
 
 Gera:
     data/raw/wikidata_clubes_br.json   resposta original do Wikidata (reprodutibilidade)
@@ -30,7 +31,7 @@ ENDPOINT = "https://query.wikidata.org/sparql"
 USER_AGENT = "AtlasDoFutebol/0.1 (https://github.com/lucasfmgil/atlas-do-futebol)"
 
 RAIZ = Path(__file__).resolve().parent.parent
-CURADORIA = RAIZ / "data" / "curadoria" / "divisoes_2026.csv"
+CURADORIA_DIR = RAIZ / "data" / "curadoria"
 RAW = RAIZ / "data" / "raw" / "wikidata_clubes_br.json"
 PROCESSED = RAIZ / "data" / "processed"
 
@@ -70,8 +71,14 @@ GROUP BY ?clube ?clubeLabel ?fundacao ?sede ?sedeLabel
 PONTO = re.compile(r"Point\(\s*(-?[\d.]+)\s+(-?[\d.]+)\s*\)")
 
 
-def ler_curadoria() -> list[dict]:
-    with CURADORIA.open(encoding="utf-8", newline="") as f:
+def arquivo_curadoria(temporada: str | None) -> Path:
+    if temporada:
+        return CURADORIA_DIR / f"divisoes_{temporada}.csv"
+    return max(CURADORIA_DIR.glob("divisoes_*.csv"))
+
+
+def ler_curadoria(caminho: Path) -> list[dict]:
+    with caminho.open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -143,6 +150,7 @@ def processar(bruto: dict, curadoria: list[dict]) -> tuple[list[dict], list[dict
             "nome_cbf": r["nome_cbf"],
             "serie": r["serie"],
             "temporada": r["temporada"],
+            "movimento": r.get("movimento", ""),
             "uf": r["uf"],
             "cidade": r["cidade"],
             "fundacao": dados.get("fundacao", ""),
@@ -164,7 +172,9 @@ def gravar_csv(caminho: Path, linhas: list[dict], campos: list[str]) -> None:
 
 
 def main() -> int:
-    curadoria = ler_curadoria()
+    caminho = arquivo_curadoria(sys.argv[1] if len(sys.argv) > 1 else None)
+    print(f"Curadoria: {caminho.relative_to(RAIZ)}")
+    curadoria = ler_curadoria(caminho)
     qids = sorted({r["wikidata_qid"] for r in curadoria if r["wikidata_qid"]}, key=lambda q: int(q[1:]))
 
     print(f"Consultando o Wikidata para {len(qids)} clubes...")
@@ -177,8 +187,9 @@ def main() -> int:
     clubes, estadios = processar(bruto, curadoria)
     gravar_csv(PROCESSED / "clubes.csv", clubes, list(clubes[0]))
     gravar_csv(PROCESSED / "estadios.csv", estadios, list(estadios[0]) if estadios else [])
+    series = {r["serie"] for r in curadoria}
     gravar_csv(PROCESSED / "ligas.csv",
-               [{"serie": s, "qid": q, "nome": n} for s, (q, n) in LIGAS.items()],
+               [{"serie": s, "qid": q, "nome": n} for s, (q, n) in LIGAS.items() if s in series],
                ["serie", "qid", "nome"])
 
     sem_qid = sum(1 for c in clubes if not c["qid"])

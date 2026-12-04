@@ -1,0 +1,65 @@
+temporada,serie,movimento,cbf_id,nome_cbf,uf,cidade,wikidata_qid,revisar,observacao
+2027,A,permanece,20016,Flamengo,RJ,Rio de Janeiro,Q17479,,
+2027,A,permanece,20002,Palmeiras,SP,São Paulo,Q80964,,
+2027,A,permanece,59849,Cruzeiro,MG,Belo Horizonte,Q188277,,
+2027,A,permanece,20014,Fluminense,RJ,Rio de Janeiro,Q80987,,
+2027,A,permanece,61377,Bahia,BA,Salvador,Q198032,,
+2027,A,permanece,20052,Athletico Paranaense,PR,Curitiba,Q506832,,
+2027,A,permanece,20008,Santos FC,SP,Santos,Q80955,,
+2027,A,permanece,20007,Red Bull Bragantino,SP,Bragança Paulista,Q541744,,
+2027,A,permanece,60646,Vasco da Gama Saf,RJ,Rio de Janeiro,Q5014111,,
+2027,A,permanece,62194,Atlético Mineiro,MG,Belo Horizonte,Q270995,,
+2027,A,permanece,20005,São Paulo,SP,São Paulo,Q38568,,
+2027,A,permanece,20001,Corinthians,SP,São Paulo,Q35933,,
+2027,A,permanece,61590,Coritiba SAF,PR,Curitiba,Q478317,,
+2027,A,permanece,20018,Vitória,BA,Salvador,Q274465,,
+2027,A,permanece,20385,Mirassol,SP,Mirassol,Q2622870,,
+2027,A,permanece,20013,Grêmio,RS,Porto Alegre,Q221695,,
+2027,A,promovido da Série B,31514,Gremio Novorizontino - Saf,SP,Novo Horizonte,Q10292312,,"Top 2 da Série B 2026 (REC Série B, art. 5)"
+2027,A,promovido da Série B,20027,Juventude,RS,Caxias do Sul,Q910453,,"Top 2 da Série B 2026 (REC Série B, art. 5)"
+2027,A,promovido da Série B,20079,Vila Nova,GO,Goiânia,Q1513287,,Venceu o Playoff de Acesso da Série B 2026 (art. 5)
+2027,A,promovido da Série B,63238,Fortaleza SAF,CE,Fortaleza,Q188841,,Venceu o Playoff de Acesso da Série B 2026 (art. 5)
+2027,B,rebaixado da Série A,60175,Botafogo,RJ,Rio de Janeiro,Q80958,,"4 últimos da Série A 2026 (REC Série A, art. 8)"
+2027,B,rebaixado da Série A,20011,Internacional,RS,Porto Alegre,Q80845,,"4 últimos da Série A 2026 (REC Série A, art. 8)"
+2027,B,rebaixado da Série A,20022,Remo,PA,Belém,Q2552872,,"4 últimos da Série A 2026 (REC Série A, art. 8)"
+2027,B,rebaixado da Série A,20086,Chapecoense,SC,Chapecó,Q2536715,,"4 últimos da Série A 2026 (REC Série A, art. 8)"
+2027,B,permanece,20019,Criciúma,SC,Criciúma,Q598834,,
+2027,B,permanece,62261,Atlético Goianiense Saf,GO,Goiânia,Q198034,,
+2027,B,permanece,20032,CRB,AL,Maceió,Q1024264,,
+2027,B,permanece,20028,Goiás,GO,Goiânia,Q816779,,
+2027,B,permanece,20010,Sport Recife,PE,Recife,Q219098,,
+2027,B,permanece,20106,Operário,PR,Ponta Grossa,Q2580083,,
+2027,B,permanece,31790,São Bernardo SAF,SP,São Bernardo do Campo,Q557103,,
+2027,B,permanece,56654,Botafogo,SP,Ribeirão Preto,Q2332493,,
+2027,B,permanece,59896,Athletic SAF,MG,São João del-Rei,Q9636189,,
+2027,B,permanece,20800,Cuiabá,MT,Cuiabá,Q2945011,,
+2027,B,permanece,20023,Náutico,PE,Recife,Q73971,,
+2027,B,permanece,20031,Ceará,CE,Fortaleza,Q1052219,,
+2027,B,promovido da Série C,21918,Maringá FC SAF,PR,Maringá,Q110761985,,"Top 2 de grupo na 2ª fase da Série C 2026 (REC Série C, art. 5)"
+2027,B,promovido da Série C,20039,Santa Cruz,PE,Recife,Q508440,,"Top 2 de grupo na 2ª fase da Série C 2026 (REC Série C, art. 5)"
+2027,B,promovido da Série C,20038,Ferroviária,SP,Araraquara,Q4810263,,"Top 2 de grupo na 2ª fase da Série C 2026 (REC Série C, art. 5)"
+2027,B,promovido da Série C,20107,Inter de Limeira,SP,Limeira,Q286409,,"Top 2 de grupo na 2ª fase da Série C 2026 (REC Série C, art. 5)"
+2027,C,rebaixado da Série B,20058,Avaí,SC,Florianópolis,Q374069,,"4 últimos da Série B 2026 (REC Série B, art. 5)"
+2027,C,rebaixado da Série B,62726,Londrina SAF,PR,Londrina,Q1633430,,"4 últimos da Série B 2026 (REC Série B, art. 5)"
+2027,C,rebaixado da Série B,59897,América,MG,Belo Horizonte,Q338285,,"4 últimos da Série B 2026 (REC Série B, art. 5)"
+2027,C,rebaixado da Série B,20037,Ponte Preta,SP,Campinas,Q219120,,"4 últimos da Série B 2026 (REC Série B, art. 5)"
+2027,C,permanece,63524,Botafogo Pb Saf,PB,João Pessoa,Q2911646,,
+2027,C,permanece,63843,Brusque,SC,Brusque,Q2663005,,
+2027,C,permanece,35322,Floresta,CE,Fortaleza,Q10282853,,
+2027,C,permanece,20017,Paysandu,PA,Belém,Q1508285,,
+2027,C,permanece,20379,Ypiranga,RS,Erechim,Q674632,,
+2027,C,permanece,20024,Guarani,SP,Campinas,Q1133475,,
+2027,C,permanece,59879,Figueirense,SC,Florianópolis,Q218334,,
+2027,C,permanece,20043,Maranhão,MA,São Luís,Q3287448,,
+2027,C,permanece,64052,Amazonas SAF,AM,Manaus,Q86729529,,
+2027,C,permanece,20062,Caxias,RS,Caxias do Sul,Q1703589,,
+2027,C,permanece,64742,ITUANO FC,SP,Itu,Q1675351,,
+2027,C,permanece,20065,Volta Redonda,RJ,Volta Redonda,Q2553450,,
+2027,C,permanece,40387,Barra Futebol Clube,SC,Balneário Camboriú,Q16496883,,
+2027,C,permanece,20164,Anápolis,GO,Anápolis,Q2857911,,
+2027,C,promovido da Série D,20098,Gama,DF,Gama,Q375697,,"Semifinalista da Série D 2026 (REC Série D, art. 6)"
+2027,C,promovido da Série D,20108,Asa,AL,Arapiraca,Q2306468,,"Semifinalista da Série D 2026 (REC Série D, art. 6)"
+2027,C,promovido da Série D,20042,Abc F. C.,RN,Natal,Q287129,,"Semifinalista da Série D 2026 (REC Série D, art. 6)"
+2027,C,promovido da Série D,64223,Uberlândia Saf,MG,Uberlândia,Q1857213,,"Semifinalista da Série D 2026 (REC Série D, art. 6)"
+2027,C,promovido da Série D,20050,Nacional,AM,Manaus,Q513549,,"Venceu o Playoff de Acesso da Série D 2026 (REC Série D, art. 6)"
+2027,C,promovido da Série D,20101,Goiatuba,GO,Goiatuba,Q3109914,sim,"Venceu o Playoff de Acesso da Série D 2026 (REC Série D, art. 6); empate em pontos e saldo com o São José (0-0 e 1-1), desempate pela melhor campanha (art. 21 §5º); Goiatuba teve o mando da volta, portanto melhor campanha"

@@ -22,13 +22,13 @@ Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e su
 
 ## Como usar
 
-Extrair os dados do Wikidata para os clubes da lista de curadoria (Brasil, Séries A–D de 2026):
+Extrair os dados do Wikidata para os clubes da lista de curadoria (por padrão, a temporada mais recente: 2027, Séries A–C):
 
 ```powershell
 python src/extrair_wikidata.py
 ```
 
-Lê `data/curadoria/divisoes_2026.csv` (clubes de cada série, conferidos com a CBF) e gera `data/raw/wikidata_clubes_br.json` e os CSVs em `data/processed/` (`clubes.csv`, `estadios.csv`, `ligas.csv`).
+Lê `data/curadoria/divisoes_<ano>.csv` (clubes de cada série, conferidos com as tabelas e regulamentos da CBF; `python src/extrair_wikidata.py 2026` usa a temporada 2026) e gera `data/raw/wikidata_clubes_br.json` e os CSVs em `data/processed/` (`clubes.csv`, `estadios.csv`, `ligas.csv`).
 
 ## Requisitos
 

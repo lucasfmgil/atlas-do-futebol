@@ -64,7 +64,7 @@ temporada,serie,grupo_1a_fase,cbf_id,nome_cbf,uf,cidade,wikidata_qid,revisar,obs
 2026,D,A1,21638,São Raimundo,RR,Boa Vista,Q3509866,,
 2026,D,A1,62190,Monte Roraima,RR,Boa Vista,Q130543705,,
 2026,D,A1,52844,Manaus,AM,Manaus,Q20059057,,
-2026,D,A1,20353,Sampaio,RR,Boa Vista,Q5612793,sim,"Conferir se ""Sampaio"" (RR) é o Grêmio Atlético Sampaio"
+2026,D,A1,20353,Sampaio,RR,Boa Vista,Q5612793,,"Grêmio Atlético Sampaio (GAS); confirmado pelo REC Série D 2026, Anexo A"
 2026,D,A2,53757,Guaporé F.c.,RO,Rolim de Moura,Q65175102,,
 2026,D,A2,56220,Gazin Porto Velho,RO,Porto Velho,Q61002496,,Gazin é patrocínio; clube é o Porto Velho Esporte Clube
 2026,D,A2,21745,Araguaina Futebol E Regatas,TO,Araguaína,Q2621796,,
@@ -82,7 +82,7 @@ temporada,serie,grupo_1a_fase,cbf_id,nome_cbf,uf,cidade,wikidata_qid,revisar,obs
 2026,D,A4,63519,Ceilândia Saf,DF,Ceilândia,Q612015,,
 2026,D,A4,20064,Mixto,MT,Cuiabá,Q2552673,,
 2026,D,A4,20287,União,MT,Rondonópolis,Q3551886,,
-2026,D,A4,35079,Operário,MT,Várzea Grande,Q48855349,sim,Há dois Operário em Várzea Grande (Q48855349 e Q3354098); escolhido o que o Wikidata liga à Série D
+2026,D,A4,35079,Operário,MT,Várzea Grande,Q48855349,,"Clube Esportivo Operário Varzeagrandense; confirmado pelo REC Série D 2026, Anexo A"
 2026,D,A5,20810,Trem,AP,Macapá,Q2588630,,
 2026,D,A5,20782,Aguia de Maraba,PA,Marabá,Q2493830,,
 2026,D,A5,20372,Imperatriz,MA,Imperatriz,Q3487445,,
@@ -94,22 +94,22 @@ temporada,serie,grupo_1a_fase,cbf_id,nome_cbf,uf,cidade,wikidata_qid,revisar,obs
 2026,D,A6,20429,Parnahyba,PI,Parnaíba,Q7139241,,
 2026,D,A6,20056,Sampaio Corrêa,MA,São Luís,Q2453706,,
 2026,D,A6,20029,Moto Club,MA,São Luís,Q2663087,,
-2026,D,A6,21894,Iape,MA,São Luís,,sim,Sem item no Wikidata
+2026,D,A6,21894,Iape,MA,São Luís,,sim,IAPE (Instituto de Administração de Projeto Educacional); sem item no Wikidata
 2026,D,A7,20091,Ferroviário,CE,Fortaleza,Q2667793,,
 2026,D,A7,20111,Piauí,PI,Teresina,Q7190396,,
 2026,D,A7,35775,Fluminense,PI,Teresina,Q10282979,,
 2026,D,A7,53914,Altos,PI,Altos,Q23465149,,
-2026,D,A7,62217,Tirol - SAF,CE,Fortaleza,,sim,Sem item no Wikidata
+2026,D,A7,62217,Tirol - SAF,CE,Fortaleza,,sim,SAF Centro de Formação de Atletas do Tirol; sem item no Wikidata
 2026,D,A7,35316,Fc Atlético Cearense,CE,Fortaleza,Q2946174,,
 2026,D,A8,20042,Abc F. C.,RN,Natal,Q287129,,
 2026,D,A8,62025,America F.c. Saf,RN,Natal,Q482262,,
 2026,D,A8,59116,Maguary,PE,Bonito,Q7579332,,
 2026,D,A8,20112,Central de Caruaru,PE,Caruaru,Q2506734,,
 2026,D,A8,20390,Sousa,PB,Sousa,Q7565234,,
-2026,D,A8,60415,Laguna,RN,Natal,,sim,Sem item no Wikidata
+2026,D,A8,60415,Laguna,RN,Natal,,sim,Clube Laguna SAF; sem item no Wikidata
 2026,D,A9,20071,Treze,PB,Campina Grande,Q1387757,,
 2026,D,A9,20034,Sergipe,SE,Aracaju,Q2280399,,
-2026,D,A9,37846,Serra Branca Esporte Clube,PB,Serra Branca,Q7477427,,
+2026,D,A9,37846,Serra Branca Esporte Clube,PB,Serra Branca,Q7477427,sim,"REC: ""Paraiba Sport Clube (Serra Branca)""; Wikidata tem ""Serra Branca Esporte Clube"" (Q7477427), possivelmente outro clube"
 2026,D,A9,35680,Lagarto F.c.,SE,Lagarto,Q6471925,,
 2026,D,A9,55531,Retrô,PE,Camaragibe,Q65164985,,
 2026,D,A9,35768,Decisão,PE,Bonito,Q10372660,,
@@ -123,13 +123,13 @@ temporada,serie,grupo_1a_fase,cbf_id,nome_cbf,uf,cidade,wikidata_qid,revisar,obs
 2026,D,A11,34709,Betim Futebol,MG,Betim,Q65165267,,
 2026,D,A11,64669,CRAC,GO,Catalão,Q2663386,,
 2026,D,A11,21817,Ivinhema Futebol Clube,MS,Ivinhema,Q6099009,,
-2026,D,A11,63665,Abecat Saf,GO,Catalão,,sim,Sem item no Wikidata
+2026,D,A11,63665,Abecat Saf,GO,Ouvidor,,sim,"ABECAT - Ouvidorense SAF, segundo o REC; sem item no Wikidata"
 2026,D,A11,20041,Operário,MS,Campo Grande,Q671621,,
 2026,D,A12,20432,Democrata,MG,Governador Valadares,Q2667613,,
 2026,D,A12,34027,Tombense,MG,Tombos,Q1138634,,
 2026,D,A12,20081,Vitoria F. C.,ES,Vitória,Q1581559,,
 2026,D,A12,62546,Rio Branco,ES,Vitória,Q2508289,,
-2026,D,A12,62328,Porto Sport Club,ES,Vitória,Q128554051,,
+2026,D,A12,62328,Porto Sport Club,BA,Porto Seguro,Q128554051,sim,"""Porto Seguro SAF"" (BA) no REC; item Q128554051 ""Porto Sport Club"" não tem localização no Wikidata"
 2026,D,A12,21942,Real Noroeste Capixaba F. C.,ES,Águia Branca,Q7301009,,
 2026,D,A13,63521,Portuguesa Saf,SP,São Paulo,Q204675,,
 2026,D,A13,31399,Água Santa,SP,Diadema,Q7011361,,
@@ -142,16 +142,16 @@ temporada,serie,grupo_1a_fase,cbf_id,nome_cbf,uf,cidade,wikidata_qid,revisar,obs
 2026,D,A14,31535,Velo Clube,SP,Rio Claro,Q4810256,,
 2026,D,A14,32387,Sampaio Correa,RJ,Saquarema,Q7410079,,
 2026,D,A14,64287,Nova Iguaçu Saf,RJ,Nova Iguaçu,Q3345324,,
-2026,D,A14,32036,Marica,RJ,Maricá,Q10275183,,
+2026,D,A14,32036,Marica,RJ,Maricá,Q30932303,,Maricá Futebol Clube (o REC confirma; o item anterior era o EC Maricá)
 2026,D,A15,39727,Santa Catarina Clube,SC,Rio do Sul,Q10367756,,
 2026,D,A15,20816,Leão do Vale - Cianorte,PR,Cianorte,Q617367,,
-2026,D,A15,21922,Cascavel,PR,Cascavel,Q5510503,sim,Três clubes em Cascavel no Wikidata; escolhido o FC Cascavel
+2026,D,A15,21922,Cascavel,PR,Cascavel,Q5510503,,"Futebol Clube Cascavel; confirmado pelo REC Série D 2026, Anexo A"
 2026,D,A15,33061,São Luiz,RS,Ijuí,Q5399137,,
 2026,D,A15,20076,Joinville,SC,Joinville,Q2035444,,
 2026,D,A15,20225,Guarany FC,RS,Bagé,Q1976519,,
 2026,D,A16,63571,Blumenau,SC,Blumenau,Q2907374,,
 2026,D,A16,20207,Marcílio Dias,SC,Itajaí,Q2980357,,
-2026,D,A16,54488,Sãojoseense,PR,São José dos Pinhais,Q28680247,sim,"Conferir se ""Sãojoseense"" é o Independente Futebol São Joseense"
+2026,D,A16,54488,Sãojoseense,PR,São José dos Pinhais,,sim,"Gonçalves Bacetto e Pelc EC (Sãojoseense), segundo o REC; sem item correspondente no Wikidata"
 2026,D,A16,20319,São José,RS,Porto Alegre,Q2508225,,
 2026,D,A16,64810,Gremio Esportivo Brasil SAF,RS,Pelotas,Q1474977,,
 2026,D,A16,56804,Azuriz,PR,Pato Branco,Q65162331,,

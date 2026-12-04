@@ -30,7 +30,8 @@ Wikidata (SPARQL) ──► data/raw/ (JSON original)
 | Licença do código | MIT (`LICENSE`)  |
 | Licença dos dados | CC BY 4.0 (`data/`) |
 | Escopo inicial    | Brasil, Séries A–D |
-| Série atual de cada clube | Lista de curadoria por temporada (`data/curadoria/divisoes_<ano>.csv`), conferida com as tabelas da CBF |
+| Série atual de cada clube | Lista de curadoria por temporada (`data/curadoria/divisoes_<ano>.csv`), conferida com as tabelas e regulamentos (REC) da CBF |
+| Temporada padrão | A mais recente com curadoria (hoje 2027, Séries A–C) |
 
 ## Fontes de dados
 
@@ -46,7 +47,9 @@ Wikidata (SPARQL) ──► data/raw/ (JSON original)
 ## Limitações conhecidas
 
 - No Wikidata, a liga do clube (`P118`) mistura ligas atuais e passadas, sem data (só 4 de 171 ligações têm data). Os itens das temporadas (ex.: "Série A de 2026") existem, mas não listam participantes. Por isso a série atual vem da curadoria.
-- 4 clubes da Série D de 2026 não têm item no Wikidata; 15 não têm estádio atual; 10 estádios não têm coordenadas.
+- A Série D de 2027 ainda não pode ser montada: os participantes vêm dos estaduais e de critérios da CBF ainda não publicados.
+- A Série C de 2027 tem 24 clubes (4 rebaixados da B e 6 promovidos da D, mas só 2 rebaixados da C).
+- 2027 (A–C): 3 clubes sem estádio atual no Wikidata (Maringá, Floresta, Goiatuba). Série D 2026: 6 clubes sem item no Wikidata.
 
 ## Convenções
 
