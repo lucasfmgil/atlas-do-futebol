@@ -4,7 +4,7 @@
 - [x] Estrutura de pastas e documentos
 - [ ] Ambiente: Git, Python, GitHub CLI, VS Code
 - [ ] Repositório Git local + primeiro commit
-- [ ] Repositório público no GitHub
+- [x] Repositório público no GitHub
 - [ ] Escolher licença
 
 ## Fase 1 — Dados
