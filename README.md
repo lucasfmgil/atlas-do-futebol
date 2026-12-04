@@ -4,6 +4,22 @@ Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e su
 
 > Status: fase 3 — publicação no GitHub Pages (https://lucasfmgil.github.io/atlas-do-futebol/). Mapa interativo com os 64 clubes das Séries A–C de 2027.
 
+## Apresentação
+
+O **Atlas do Futebol** mostra onde o futebol brasileiro joga. A primeira edição traz o mapa interativo dos **64 clubes das Séries A, B e C de 2027**, cada um posicionado no **estádio onde manda seus jogos**.
+
+**[Abrir o mapa →](https://lucasfmgil.github.io/atlas-do-futebol/)**
+
+- **Mapa publicado:** cores e filtro por série; ao clicar num clube, aparecem a cidade, o estádio, a capacidade e quem subiu ou desceu de 2026 para 2027.
+- **Base validada:**
+  - A composição das séries segue a classificação e os regulamentos da CBF.
+  - Estádios e coordenadas vêm do Wikidata.
+  - Dados e GeoJSON obedecem a esquemas congelados, conferidos automaticamente.
+- **Publicação reproduzível:** o GitHub Pages é atualizado pelo GitHub Actions a cada mudança, só depois de passar pelas validações.
+- **Dados abertos:** o GeoJSON do mapa pode ser baixado; código sob MIT e dados sob CC BY 4.0.
+
+Apresentação completa: [docs/apresentacao.md](docs/apresentacao.md).
+
 ## Estrutura
 
 | Pasta     | Conteúdo                                   |
