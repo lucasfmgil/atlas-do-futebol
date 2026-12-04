@@ -2,8 +2,8 @@
 
 ## Fase 0 — Fundação (atual)
 - [x] Estrutura de pastas e documentos
-- [ ] Ambiente: Git, Python, GitHub CLI, VS Code
-- [ ] Repositório Git local + primeiro commit
+- [x] Ambiente: Git, Python, GitHub CLI, VS Code
+- [x] Repositório Git local + primeiro commit
 - [x] Repositório público no GitHub
 - [ ] Escolher licença
 
