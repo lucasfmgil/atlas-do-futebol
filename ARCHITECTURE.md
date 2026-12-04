@@ -18,7 +18,8 @@ data/  ──►  src/ (processamento)  ──►  output/ (mapas gerados)
 | Biblioteca de mapa| **A definir**    |
 | Formato de dados  | **A definir** (CSV / GeoJSON) |
 | Gerenciador de dependências | **A definir** (`venv` + `requirements.txt` ou `uv`) |
-| Licença           | **A definir**    |
+| Licença do código | MIT (`LICENSE`)  |
+| Licença dos dados | **A definir** na fase 1 (CC BY 4.0 ou ODbL), conforme as fontes |
 
 ## Convenções
 

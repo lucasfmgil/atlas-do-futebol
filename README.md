@@ -29,4 +29,5 @@ Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e su
 
 ## Licença
 
-A definir.
+- **Código:** [MIT](LICENSE).
+- **Dados** (`data/`): a definir na fase 1, conforme as fontes usadas (CC BY 4.0 ou ODbL).

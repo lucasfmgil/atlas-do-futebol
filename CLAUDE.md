@@ -13,7 +13,7 @@ The user communicates in Portuguese (pt-BR); project documents are written in Po
 ## Living documents — keep them in sync
 
 - `ROADMAP.md` — phases (0 Fundação → 1 Dados → 2 Primeiro mapa → 3 Publicação).
-- `ARCHITECTURE.md` — technical decisions. Several are still **A definir** (map library, data format CSV/GeoJSON, dependency manager `venv`+`requirements.txt` vs `uv`, license). Don't pick these silently; propose and record the decision there.
+- `ARCHITECTURE.md` — technical decisions. Several are still **A definir** (map library, data format CSV/GeoJSON, dependency manager `venv`+`requirements.txt` vs `uv`, data license — code is MIT, data license is decided in Phase 1 to match the data sources). Don't pick these silently; propose and record the decision there.
 - `TASKS.md` — current task list; update it when finishing or starting work.
 
 ## Intended architecture

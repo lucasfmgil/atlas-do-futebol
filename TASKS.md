@@ -3,7 +3,7 @@
 ## Em andamento
 
 ## Próximas
-- [ ] Escolher licença e adicionar `LICENSE`
+- [ ] Fase 1: definir fontes, formato e licença dos dados
 
 ## Concluídas
 - [x] Estrutura inicial de pastas e documentos
@@ -11,3 +11,4 @@
 - [x] `git init` (branch `main`)
 - [x] Identidade Git configurada e primeiro commit
 - [x] Repositório público no GitHub: https://github.com/lucasfmgil/atlas-do-futebol
+- [x] Licença do código: MIT (`LICENSE`)
