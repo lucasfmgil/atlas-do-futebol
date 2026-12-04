@@ -2,7 +2,7 @@
 
 Projeto open source para mapear o futebol mundial: clubes, estádios, ligas e sua geografia.
 
-> Status: fase 2 — primeiro mapa interativo (Leaflet) com os clubes das Séries A–C de 2027.
+> Status: fase 3 — publicação no GitHub Pages (https://lucasfmgil.github.io/atlas-do-futebol/). Mapa interativo com os 64 clubes das Séries A–C de 2027.
 
 ## Estrutura
 
@@ -43,6 +43,15 @@ python src/gerar_mapa.py
 ```
 
 O gerador valida o GeoJSON contra o esquema congelado ([docs/esquema-geojson.md](docs/esquema-geojson.md)); para validar de novo: `python src/validar_geojson.py`. Depois abra `output/mapa_2027.html` no navegador. Nomes curtos e estádios complementares vêm da camada de visualização ([docs/camada-visualizacao.md](docs/camada-visualizacao.md)); pendências em [docs/pendencias.md](docs/pendencias.md).
+
+Montar o site publicado (pasta `site/`) e testar localmente antes de subir:
+
+```powershell
+python src/publicar.py
+python -m http.server 8000 --directory site
+```
+
+A publicação no GitHub Pages é automática a cada push na `main`; veja [docs/publicacao.md](docs/publicacao.md).
 
 ## Requisitos
 

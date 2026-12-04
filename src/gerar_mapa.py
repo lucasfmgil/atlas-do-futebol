@@ -136,8 +136,11 @@ HTML = """<!doctype html>
 </head>
 <body>
 <div id="mapa"></div>
+<noscript><p style="padding:16px">O mapa precisa de JavaScript.</p></noscript>
 <script>
-const DADOS = __GEOJSON__;
+// FONTE: o GeoJSON embutido (output/, abre sem servidor) ou o caminho relativo do
+// arquivo publicado (site/, carregado com fetch). Ver docs/publicacao.md.
+const FONTE = __FONTE__;
 const CORES = __CORES__;
 const FORA = __FORA__;
 const DESLOC = __DESLOC__;
@@ -147,6 +150,10 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 18,
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Dados: <a href="https://www.wikidata.org">Wikidata</a> (CC0), CBF',
 }).addTo(mapa);
+
+let DADOS = null;
+const camadas = {};
+Object.keys(CORES).forEach(s => { camadas[s] = L.layerGroup(); });
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -171,13 +178,26 @@ function popup(p) {
     <table>${linhas.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("")}</table>${wd}</div>`;
 }
 
+function reposicionar() {
+  Object.values(camadas).forEach(g => g.eachLayer(m => {
+    if (!m.options.desloc) return;
+    m._base ||= m.getLatLng();
+    const pt = mapa.latLngToLayerPoint(m._base).add(m.options.desloc);
+    m.setLatLng(mapa.layerPointToLatLng(pt));
+  }));
+}
+
+function caixa(html) {
+  const c = L.control({ position: "topleft" });
+  c.onAdd = () => { const d = L.DomUtil.create("div", "titulo"); d.innerHTML = html; return d; };
+  c.addTo(mapa);
+}
+
+function iniciar() {
 // Estádios compartilhados: os pontos são afastados só na tela, em círculo de ~8 px.
 // O GeoJSON mantém a coordenada real do estádio.
 const porEstadio = {};
 DADOS.features.forEach(f => (porEstadio[f.properties.estadio_qid] ||= []).push(f));
-
-const camadas = {};
-Object.keys(CORES).forEach(s => { camadas[s] = L.layerGroup(); });
 
 DADOS.features.forEach(f => {
   const p = f.properties;
@@ -196,14 +216,6 @@ DADOS.features.forEach(f => {
   camadas[p.serie]?.addLayer(m);
 });
 
-function reposicionar() {
-  Object.values(camadas).forEach(g => g.eachLayer(m => {
-    if (!m.options.desloc) return;
-    m._base ||= m.getLatLng();
-    const pt = mapa.latLngToLayerPoint(m._base).add(m.options.desloc);
-    m.setLatLng(mapa.layerPointToLatLng(pt));
-  }));
-}
 mapa.on("zoomend", reposicionar);
 
 const series = [...new Set(DADOS.features.map(f => f.properties.serie))].sort();
@@ -218,39 +230,57 @@ const limites = L.latLngBounds(DADOS.features.map(f => [f.geometry.coordinates[1
 if (limites.isValid()) mapa.fitBounds(limites, { padding: [30, 30] });
 reposicionar();
 
-const titulo = L.control({ position: "topleft" });
-titulo.onAdd = () => {
-  const d = L.DomUtil.create("div", "titulo");
-  d.innerHTML = `<h1>Atlas do Futebol — ${esc(DADOS.features[0]?.properties.temporada)}</h1>
-    <p>${DADOS.features.length} clubes no mapa${FORA.length ? ` · ${FORA.length} pendentes sem estádio` : ""}</p>`;
-  return d;
-};
-titulo.addTo(mapa);
+const baixar = typeof FONTE === "string" ? ` · <a href="${esc(FONTE)}" download>baixar GeoJSON</a>` : "";
+caixa(`<h1>Atlas do Futebol — ${esc(DADOS.features[0]?.properties.temporada)}</h1>
+  <p>${DADOS.features.length} clubes no mapa${FORA.length ? ` · ${FORA.length} pendentes sem estádio` : ""}${baixar}</p>`);
+}
+
 mapa.zoomControl.setPosition("bottomright");
+(typeof FONTE === "string"
+  ? fetch(FONTE, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(`HTTP ${r.status} em ${FONTE}`); return r.json(); })
+  : Promise.resolve(FONTE))
+  .then(g => { DADOS = g; iniciar(); })
+  .catch(e => {
+    console.error(e);
+    caixa(`<h1>Atlas do Futebol</h1><p>Não foi possível carregar os dados (${esc(e.message)}).</p>`);
+  });
 </script>
 </body>
 </html>
 """
 
 
+def json_js(valor) -> str:
+    """JSON seguro para dentro de <script> (não fecha a tag)."""
+    return json.dumps(valor, ensure_ascii=False).replace("</", "<\\/")
+
+
+def gerar_html(geojson: dict, fora: list[dict], fonte: str | None = None) -> str:
+    """HTML do mapa. fonte=None embute o GeoJSON; fonte="arquivo.geojson" carrega por fetch."""
+    temporada = geojson["name"].split("_")[-1]
+    fora_lista = [{"nome_cbf": c["nome_cbf"], "serie": c["serie"], "qid": c["qid"]} for c in fora]
+    return (HTML
+            .replace("__LEAFLET__", LEAFLET)
+            .replace("__TEMPORADA__", temporada)
+            .replace("__FONTE__", json_js(fonte if fonte is not None else geojson))
+            .replace("__CORES__", json.dumps(CORES))
+            .replace("__DESLOC__", str(DESLOCAMENTO_PX))
+            .replace("__FORA__", json_js(fora_lista)))
+
+
+def gravar_geojson(geojson: dict, caminho: Path) -> None:
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    caminho.write_text(json.dumps(geojson, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+
 def main() -> int:
     geojson, fora = montar_geojson()
     temporada = geojson["name"].split("_")[-1]
-    OUTPUT.mkdir(exist_ok=True)
 
     caminho_geo = OUTPUT / f"clubes_{temporada}.geojson"
-    caminho_geo.write_text(json.dumps(geojson, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-
-    fora_lista = [{"nome_cbf": c["nome_cbf"], "serie": c["serie"], "qid": c["qid"]} for c in fora]
-    html = (HTML
-            .replace("__LEAFLET__", LEAFLET)
-            .replace("__TEMPORADA__", temporada)
-            .replace("__GEOJSON__", json.dumps(geojson, ensure_ascii=False).replace("</", "<\\/"))
-            .replace("__CORES__", json.dumps(CORES))
-            .replace("__DESLOC__", str(DESLOCAMENTO_PX))
-            .replace("__FORA__", json.dumps(fora_lista, ensure_ascii=False).replace("</", "<\\/")))
+    gravar_geojson(geojson, caminho_geo)
     caminho_html = OUTPUT / f"mapa_{temporada}.html"
-    caminho_html.write_text(html, encoding="utf-8", newline="\n")
+    caminho_html.write_text(gerar_html(geojson, fora), encoding="utf-8", newline="\n")
 
     print(f"{len(geojson['features'])} clubes no mapa; {len(fora)} fora:")
     for c in fora:

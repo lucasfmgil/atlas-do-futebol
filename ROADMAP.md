@@ -27,5 +27,8 @@
 
 Fase 2 concluída em 2026-12-04.
 
-## Fase 3 — Publicação (próxima)
-- Documentação, contribuição e site do projeto
+## Fase 3 — Publicação (atual)
+- [x] Estratégia: GitHub Actions + `src/publicar.py` → `site/` (`docs/publicacao.md`)
+- [x] Site testado localmente (GeoJSON carregado por fetch)
+- [ ] Ativar o GitHub Pages (Source: GitHub Actions) e fazer o primeiro deploy
+- [ ] Documentação para contribuidores

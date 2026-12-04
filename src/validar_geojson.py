@@ -187,16 +187,24 @@ def validar(caminho: Path, caminho_html: Path | None = None) -> int:
             if cbf_id not in vistos_cbf:
                 avisos.append(f"{r['nome_cbf']} está em clubes.csv mas não no mapa")
 
-    # O HTML deve embutir exatamente o mesmo GeoJSON
+    # O HTML deve embutir exatamente o mesmo GeoJSON (output/) ou apontar para este arquivo (site/)
     if caminho_html is None:
         caminho_html = caminho.with_name(caminho.name.replace("clubes_", "mapa_").replace(".geojson", ".html"))
     if caminho_html.exists():
         html = caminho_html.read_text(encoding="utf-8")
-        m_html = re.search(r"^const DADOS = (.*);$", html, re.M)
+        m_html = re.search(r"^const FONTE = (.*);$", html, re.M)
         if not m_html:
-            erros.append(f"{caminho_html.name}: não encontrei 'const DADOS = ...;'")
-        elif json.loads(m_html.group(1).replace("<\\/", "</")) != g:
-            erros.append(f"{caminho_html.name}: GeoJSON embutido difere de {caminho.name}")
+            erros.append(f"{caminho_html.name}: não encontrei 'const FONTE = ...;'")
+        else:
+            fonte = json.loads(m_html.group(1).replace("<\\/", "</"))
+            if isinstance(fonte, str):
+                alvo = (caminho_html.parent / fonte).resolve()
+                if "/" in fonte or "\\" in fonte or fonte.startswith("."):
+                    erros.append(f"{caminho_html.name}: FONTE deve ser um nome de arquivo na mesma pasta, veio {fonte!r}")
+                elif alvo != caminho.resolve():
+                    erros.append(f"{caminho_html.name}: carrega {fonte!r}, mas o GeoJSON validado é {caminho.name!r}")
+            elif fonte != g:
+                erros.append(f"{caminho_html.name}: GeoJSON embutido difere de {caminho.name}")
     else:
         avisos.append(f"{caminho_html.name} não existe; conferência do HTML pulada")
 

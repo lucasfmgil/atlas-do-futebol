@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project state
 
-Atlas do Futebol is an open source project to map world football (clubs, stadiums, leagues and their geography). It is in **Phase 2 (first map)**. There are no external dependencies (stdlib only) and no lint or test setup yet. Do not invent commands; add them here once they exist.
+Atlas do Futebol is an open source project to map world football (clubs, stadiums, leagues and their geography). It is in **Phase 3 (publishing on GitHub Pages)**. There are no external dependencies (stdlib only) and no lint or test setup yet. Do not invent commands; add them here once they exist.
 
 The project name is **Atlas do Futebol** (repo `lucasfmgil/atlas-do-futebol`). Keep the name in Portuguese — never translate it to English.
 
@@ -18,6 +18,8 @@ python src/extrair_wikidata.py 2026   # a specific season
 python src/validar_dados.py            # checks data against the frozen schema; exit 1 on error
 python src/gerar_mapa.py               # writes output/clubes_<ano>.geojson + output/mapa_<ano>.html, then runs the GeoJSON validator
 python src/validar_geojson.py          # checks the GeoJSON against its frozen schema; exit 1 on error
+python src/publicar.py                 # builds site/ for GitHub Pages (validates data + GeoJSON)
+python -m http.server 8000 --directory site   # test the published site locally
 ```
 
 **The data schema is frozen (v1.0, `docs/esquema-dados.md`).** Don't add, rename, remove or reorder columns without bumping the schema version, updating `src/validar_dados.py`, and logging it in the doc's history table. Run the validator after any data change. Integrity status: `docs/relatorio-integridade-2027.md`.
@@ -39,6 +41,12 @@ Uses only the standard library. Output is sorted so reruns produce minimal diffs
 - `src/gerar_mapa.py` reads `data/processed/` plus the **visualization layer** `data/visualizacao/` and writes to `output/` (git-ignored). The layer (`nomes_exibicao.csv` = short display names; `estadios_complementares.csv` = stadium for clubs whose Wikidata item lacks `P115`, used only when extraction found none) is outside the frozen schema — see `docs/camada-visualizacao.md`. Put display-only fixes there, never in `data/curadoria/` or `data/processed/`. The GeoJSON is embedded in the HTML so the file opens without a server; coordinates are the stadium's. Clubs still without stadium/coordinates are left out and listed in `docs/pendencias.md` (currently none: 64/64 on the 2027 map).
 - **The GeoJSON format is frozen too** (`docs/esquema-geojson.md`, id `atlas-do-futebol/clubes-geojson/1.0`, stored in the file's `esquema` member): exact property order and types, `[lon, lat]`, ≤6 decimals. Changing it means bumping `ESQUEMA_GEOJSON` in `gerar_mapa.py`, `ESQUEMA` in `validar_geojson.py` and the doc's history.
 - Visual rules (`docs/regras-visuais.md`): shared stadiums (`clubes_no_estadio > 1`) are spread on a screen-space circle of `DESLOCAMENTO_PX` = 8 px in feature order; the GeoJSON keeps the true coordinates.
+
+## Publishing
+
+- `.github/workflows/pages.yml` runs `python src/publicar.py` on pushes to `main` touching `data/`, `src/` or the workflow, then deploys `site/` to GitHub Pages. The build never calls Wikidata — it only uses versioned `data/`.
+- `site/` (git-ignored, recreated each build) holds `index.html` (loads `clubes_<ano>.geojson` via `fetch`), the GeoJSON and `.nojekyll`. `output/mapa_<ano>.html` embeds the GeoJSON instead. `gerar_mapa.gerar_html(..., fonte=...)` switches between the two; the validator checks both.
+- Details: `docs/publicacao.md`.
 
 ## Living documents — keep them in sync
 

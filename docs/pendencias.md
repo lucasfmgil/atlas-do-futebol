@@ -40,6 +40,6 @@ No mapa, o popup desses clubes avisa que o estádio vem da camada de visualizaç
 |---|---|
 | Nomes de exibição | Convenção do projeto, não de fonte externa. Revisar se algum nome deve mudar |
 | Estádio do Ceará | O Wikidata registra o Presidente Vargas como estádio do Ceará, que divide o ponto com o Floresta; o Ceará manda muitos jogos no Castelão. Conferir no Wikidata |
-| Publicação | Fase 3 (GitHub Pages) |
+| Publicação | Pronta para publicar; falta ativar o Pages no GitHub (`docs/publicacao.md`) |
 | Mapa de fundo | Tiles públicos do OpenStreetMap, adequados para uso leve |
 | Capacidade e fundação | Faltam em alguns estádios e clubes; o popup mostra "—" |
