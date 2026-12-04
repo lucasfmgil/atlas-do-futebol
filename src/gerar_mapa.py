@@ -26,6 +26,8 @@ VISUALIZACAO = RAIZ / "data" / "visualizacao"
 OUTPUT = RAIZ / "output"
 
 LEAFLET = "1.9.4"
+ESQUEMA_GEOJSON = "atlas-do-futebol/clubes-geojson/1.0"
+DESLOCAMENTO_PX = 8  # estádios compartilhados: raio do círculo de pontos, em pixels de tela
 CORES = {"A": "#1b7f3b", "B": "#1f5fbf", "C": "#d9822b", "D": "#8a4fbf"}
 
 
@@ -71,28 +73,38 @@ def montar_geojson() -> tuple[dict, list[dict]]:
                 # GeoJSON usa [longitude, latitude]; 6 casas decimais ≈ 0,1 m
                 "coordinates": [round(float(e["longitude"]), 6), round(float(e["latitude"]), 6)],
             },
+            # Ordem e tipos congelados em docs/esquema-geojson.md (versão ESQUEMA_GEOJSON).
             "properties": {
-                "qid": c["qid"],
-                "cbf_id": c["cbf_id"],
+                "cbf_id": int(c["cbf_id"]),
+                "qid": c["qid"] or None,
+                "nome_exibicao": nomes.get(c["cbf_id"]) or c["nome_cbf"],
                 "nome": c["nome"],
                 "nome_cbf": c["nome_cbf"],
-                "nome_exibicao": nomes.get(c["cbf_id"]) or c["nome_cbf"],
+                "temporada": int(c["temporada"]),
                 "serie": c["serie"],
                 "liga": ligas.get(c["serie"], {}).get("nome", ""),
-                "temporada": c["temporada"],
-                "movimento": c["movimento"],
+                "movimento": c["movimento"] or None,
                 "uf": c["uf"],
                 "cidade": c["cidade"],
-                "fundacao": c["fundacao"],
+                "fundacao": int(c["fundacao"]) if c["fundacao"] else None,
                 "estadio_qid": e["qid"],
                 "estadio": e["nome"],
                 "capacidade": int(e["capacidade"]) if e["capacidade"] else None,
                 "fonte_estadio": fonte,
+                "clubes_no_estadio": 0,  # preenchido abaixo
             },
         })
-    features.sort(key=lambda f: (f["properties"]["serie"], f["properties"]["nome_exibicao"].casefold()))
+    por_estadio: dict[str, int] = {}
+    for f in features:
+        q = f["properties"]["estadio_qid"]
+        por_estadio[q] = por_estadio.get(q, 0) + 1
+    for f in features:
+        f["properties"]["clubes_no_estadio"] = por_estadio[f["properties"]["estadio_qid"]]
+    features.sort(key=lambda f: (f["properties"]["serie"], f["properties"]["nome_exibicao"].casefold(),
+                                 f["properties"]["cbf_id"]))
     temporada = clubes[0]["temporada"] if clubes else ""
-    return {"type": "FeatureCollection", "name": f"clubes_{temporada}", "features": features}, fora
+    return {"type": "FeatureCollection", "esquema": ESQUEMA_GEOJSON, "name": f"clubes_{temporada}",
+            "features": features}, fora
 
 
 HTML = """<!doctype html>
@@ -128,6 +140,7 @@ HTML = """<!doctype html>
 const DADOS = __GEOJSON__;
 const CORES = __CORES__;
 const FORA = __FORA__;
+const DESLOC = __DESLOC__;
 
 const mapa = L.map("mapa", { preferCanvas: true }).setView([-14.5, -52], 4);
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -147,6 +160,11 @@ function popup(p) {
     ["Capacidade", p.capacidade ? p.capacidade.toLocaleString("pt-BR") : "—"],
     ["Fundação", esc(p.fundacao) || "—"],
   ];
+  if (p.clubes_no_estadio > 1) {
+    const outros = DADOS.features.filter(o => o.properties.estadio_qid === p.estadio_qid && o.properties.cbf_id !== p.cbf_id)
+      .map(o => esc(o.properties.nome_exibicao)).join(", ");
+    linhas.splice(3, 0, ["Divide com", outros]);
+  }
   if (p.movimento && p.movimento !== "permanece") linhas.unshift(["Em " + esc(p.temporada), `<span class="mov">${esc(p.movimento)}</span>`]);
   const wd = p.qid ? `<a href="https://www.wikidata.org/wiki/${esc(p.qid)}" target="_blank" rel="noopener">Wikidata</a>` : "";
   return `<div class="popup"><h2>${esc(p.nome_exibicao)}</h2><div class="oficial">${esc(p.nome)}</div>
@@ -170,8 +188,10 @@ DADOS.features.forEach(f => {
     radius: 7, color: "#222", weight: 1, fillColor: CORES[p.serie], fillOpacity: 0.9,
   }).bindPopup(popup(p)).bindTooltip(esc(p.nome_exibicao));
   if (n > 1) {
+    // Regra visual (docs/regras-visuais.md): n clubes no mesmo estádio ficam num círculo de
+    // DESLOC px ao redor do ponto real, na ordem das features (série, nome), começando à direita.
     const ang = 2 * Math.PI * i / n;
-    m.options.desloc = [Math.cos(ang) * 8, Math.sin(ang) * 8];
+    m.options.desloc = [Math.cos(ang) * DESLOC, Math.sin(ang) * DESLOC];
   }
   camadas[p.serie]?.addLayer(m);
 });
@@ -227,6 +247,7 @@ def main() -> int:
             .replace("__TEMPORADA__", temporada)
             .replace("__GEOJSON__", json.dumps(geojson, ensure_ascii=False).replace("</", "<\\/"))
             .replace("__CORES__", json.dumps(CORES))
+            .replace("__DESLOC__", str(DESLOCAMENTO_PX))
             .replace("__FORA__", json.dumps(fora_lista, ensure_ascii=False).replace("</", "<\\/")))
     caminho_html = OUTPUT / f"mapa_{temporada}.html"
     caminho_html.write_text(html, encoding="utf-8", newline="\n")
@@ -235,7 +256,10 @@ def main() -> int:
     for c in fora:
         print(f"  - {c['nome_cbf']} (Série {c['serie']}, {c['qid'] or 'sem QID'})")
     print(f"Gerados: {caminho_geo.relative_to(RAIZ)} e {caminho_html.relative_to(RAIZ)}")
-    return 0
+
+    # Valida a saída contra o esquema congelado do GeoJSON.
+    import validar_geojson
+    return validar_geojson.validar(caminho_geo, caminho_html)
 
 
 if __name__ == "__main__":

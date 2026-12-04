@@ -18,11 +18,14 @@
 - [x] Relatório de integridade e esquema dos dados congelado (v1.0)
 - [ ] Revisão manual dos dados do Brasil
 
-## Fase 2 — Primeiro mapa (atual)
+## Fase 2 — Primeiro mapa (concluída)
 - [x] Escolher a biblioteca: Leaflet
 - [x] GeoJSON e mapa interativo em `output/`
 - [x] Os 3 clubes sem estádio e nomes de exibição, via camada de visualização (64 de 64 clubes)
-- [ ] Validar regra visual para estádios compartilhados e congelar o formato do GeoJSON
+- [x] Regra visual para estádios compartilhados documentada (`docs/regras-visuais.md`)
+- [x] Formato do GeoJSON congelado (v1.0) com validador
 
-## Fase 3 — Publicação
+Fase 2 concluída em 2026-12-04.
+
+## Fase 3 — Publicação (próxima)
 - Documentação, contribuição e site do projeto

@@ -5,7 +5,7 @@
 
 ## Próximas
 - [ ] Confirmar o 6º promovido da Série D 2026 (Goiatuba x São José, decidido por melhor campanha)
-- [ ] Regra visual para estádios compartilhados (Maracanã, Serra Dourada)
+- [ ] Fase 3: publicação (GitHub Pages)
 - [ ] Série D 2027: montar a curadoria quando a CBF divulgar os participantes
 - [ ] Conferir `uf` e `cidade` das Séries A–C (preenchidos à mão)
 - [ ] Série D 2026: 7 linhas com `revisar=sim` (6 sem item no Wikidata, Serra Branca)
@@ -23,6 +23,7 @@
 - [x] Curadoria 2026: 156 clubes das Séries A–D (CBF), 152 ligados ao Wikidata; 126 com coordenadas
 - [x] Revisão da Série D 2026 pelo REC (Anexo A): Sampaio, Operário-MT, Cascavel confirmados; Porto Seguro (BA), Maricá e Abecat corrigidos
 - [x] Curadoria 2027 (Séries A–C, 64 clubes) com acessos e rebaixamentos de 2026; 61 com coordenadas
+- [x] Esquema do GeoJSON congelado (v1.0) + `src/validar_geojson.py`; regras visuais documentadas; fase 2 concluída
 - [x] Camada de visualização (`data/visualizacao/`): nomes de exibição e estádios de Maringá, Floresta e Goiatuba; mapa com 64 de 64 clubes
 - [x] Fase 2: Leaflet escolhido; `src/gerar_mapa.py` gera `output/clubes_2027.geojson` e `output/mapa_2027.html` (61 clubes)
 - [x] Relatório de integridade (`docs/relatorio-integridade-2027.md`) e esquema congelado v1.0 com validador

@@ -16,7 +16,8 @@ The user communicates in Portuguese (pt-BR); project documents are written in Po
 python src/extrair_wikidata.py        # latest season in data/curadoria/ (currently 2027)
 python src/extrair_wikidata.py 2026   # a specific season
 python src/validar_dados.py            # checks data against the frozen schema; exit 1 on error
-python src/gerar_mapa.py               # writes output/clubes_<ano>.geojson and output/mapa_<ano>.html
+python src/gerar_mapa.py               # writes output/clubes_<ano>.geojson + output/mapa_<ano>.html, then runs the GeoJSON validator
+python src/validar_geojson.py          # checks the GeoJSON against its frozen schema; exit 1 on error
 ```
 
 **The data schema is frozen (v1.0, `docs/esquema-dados.md`).** Don't add, rename, remove or reorder columns without bumping the schema version, updating `src/validar_dados.py`, and logging it in the doc's history table. Run the validator after any data change. Integrity status: `docs/relatorio-integridade-2027.md`.
@@ -36,8 +37,8 @@ Uses only the standard library. Output is sorted so reruns produce minimal diffs
 ## Map
 
 - `src/gerar_mapa.py` reads `data/processed/` plus the **visualization layer** `data/visualizacao/` and writes to `output/` (git-ignored). The layer (`nomes_exibicao.csv` = short display names; `estadios_complementares.csv` = stadium for clubs whose Wikidata item lacks `P115`, used only when extraction found none) is outside the frozen schema — see `docs/camada-visualizacao.md`. Put display-only fixes there, never in `data/curadoria/` or `data/processed/`. The GeoJSON is embedded in the HTML so the file opens without a server; coordinates are the stadium's. Clubs still without stadium/coordinates are left out and listed in `docs/pendencias.md` (currently none: 64/64 on the 2027 map).
-- Shared stadiums are offset only on screen (~8 px); the GeoJSON keeps the true coordinates.
-- GeoJSON properties are not part of the frozen schema yet.
+- **The GeoJSON format is frozen too** (`docs/esquema-geojson.md`, id `atlas-do-futebol/clubes-geojson/1.0`, stored in the file's `esquema` member): exact property order and types, `[lon, lat]`, ≤6 decimals. Changing it means bumping `ESQUEMA_GEOJSON` in `gerar_mapa.py`, `ESQUEMA` in `validar_geojson.py` and the doc's history.
+- Visual rules (`docs/regras-visuais.md`): shared stadiums (`clubes_no_estadio > 1`) are spread on a screen-space circle of `DESLOCAMENTO_PX` = 8 px in feature order; the GeoJSON keeps the true coordinates.
 
 ## Living documents — keep them in sync
 

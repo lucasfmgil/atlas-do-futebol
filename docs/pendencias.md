@@ -20,6 +20,11 @@ No mapa, o popup desses clubes avisa que o estádio vem da camada de visualizaç
 
 `data/visualizacao/nomes_exibicao.csv` dá um nome curto aos 64 clubes de 2027 ("Vasco", "Atlético-MG", "Botafogo-SP", "Botafogo-PB"), usado nos rótulos e popups. Não há mais nomes repetidos. A grafia da CBF (`nome_cbf`) continua intacta nos dados.
 
+### Fechamento da fase 2
+
+- Formato do GeoJSON congelado: `docs/esquema-geojson.md` (v1.0), validado por `src/validar_geojson.py`.
+- Regra visual dos estádios compartilhados documentada em `docs/regras-visuais.md` (Maracanã, Serra Dourada, Presidente Vargas).
+
 ## Depende de confirmação externa
 
 | Item | O que falta | Como confirmar |
@@ -34,8 +39,7 @@ No mapa, o popup desses clubes avisa que o estádio vem da camada de visualizaç
 | Item | Situação |
 |---|---|
 | Nomes de exibição | Convenção do projeto, não de fonte externa. Revisar se algum nome deve mudar |
-| Estádios compartilhados | Pontos afastados ~8 px na tela (Maracanã e Serra Dourada); o GeoJSON mantém a coordenada real. Validar essa regra visual |
-| Formato do GeoJSON | As propriedades em `output/` não fazem parte do esquema congelado. Congelar antes de publicar |
+| Estádio do Ceará | O Wikidata registra o Presidente Vargas como estádio do Ceará, que divide o ponto com o Floresta; o Ceará manda muitos jogos no Castelão. Conferir no Wikidata |
 | Publicação | Fase 3 (GitHub Pages) |
 | Mapa de fundo | Tiles públicos do OpenStreetMap, adequados para uso leve |
 | Capacidade e fundação | Faltam em alguns estádios e clubes; o popup mostra "—" |

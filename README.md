@@ -42,7 +42,7 @@ Gerar o mapa interativo e o GeoJSON em `output/`:
 python src/gerar_mapa.py
 ```
 
-Depois abra `output/mapa_2027.html` no navegador. Nomes curtos e estádios complementares vêm da camada de visualização ([docs/camada-visualizacao.md](docs/camada-visualizacao.md)); pendências em [docs/pendencias.md](docs/pendencias.md).
+O gerador valida o GeoJSON contra o esquema congelado ([docs/esquema-geojson.md](docs/esquema-geojson.md)); para validar de novo: `python src/validar_geojson.py`. Depois abra `output/mapa_2027.html` no navegador. Nomes curtos e estádios complementares vêm da camada de visualização ([docs/camada-visualizacao.md](docs/camada-visualizacao.md)); pendências em [docs/pendencias.md](docs/pendencias.md).
 
 ## Requisitos
 
