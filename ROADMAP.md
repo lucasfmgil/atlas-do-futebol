@@ -20,9 +20,9 @@
 
 ## Fase 2 — Primeiro mapa (atual)
 - [x] Escolher a biblioteca: Leaflet
-- [x] GeoJSON e mapa interativo em `output/` (61 de 64 clubes de 2027)
-- [ ] Resolver os 3 clubes sem estádio
-- [ ] Nome de exibição e regra visual para estádios compartilhados
+- [x] GeoJSON e mapa interativo em `output/`
+- [x] Os 3 clubes sem estádio e nomes de exibição, via camada de visualização (64 de 64 clubes)
+- [ ] Validar regra visual para estádios compartilhados e congelar o formato do GeoJSON
 
 ## Fase 3 — Publicação
 - Documentação, contribuição e site do projeto

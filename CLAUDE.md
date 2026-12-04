@@ -35,7 +35,7 @@ Uses only the standard library. Output is sorted so reruns produce minimal diffs
 
 ## Map
 
-- `src/gerar_mapa.py` reads only `data/processed/` and writes to `output/` (git-ignored). The GeoJSON is embedded in the HTML so the file opens without a server; coordinates are the stadium's. Clubs without stadium/coordinates are left out and listed in `docs/pendencias.md`.
+- `src/gerar_mapa.py` reads `data/processed/` plus the **visualization layer** `data/visualizacao/` and writes to `output/` (git-ignored). The layer (`nomes_exibicao.csv` = short display names; `estadios_complementares.csv` = stadium for clubs whose Wikidata item lacks `P115`, used only when extraction found none) is outside the frozen schema — see `docs/camada-visualizacao.md`. Put display-only fixes there, never in `data/curadoria/` or `data/processed/`. The GeoJSON is embedded in the HTML so the file opens without a server; coordinates are the stadium's. Clubs still without stadium/coordinates are left out and listed in `docs/pendencias.md` (currently none: 64/64 on the 2027 map).
 - Shared stadiums are offset only on screen (~8 px); the GeoJSON keeps the true coordinates.
 - GeoJSON properties are not part of the frozen schema yet.
 

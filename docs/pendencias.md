@@ -1,33 +1,41 @@
 # Pendências
 
-Atualizado em 2026-12-04 · Temporada do mapa: 2027 (Séries A–C)
+Atualizado em 2026-12-04 · Temporada do mapa: 2027 (Séries A–C) · Esquema dos dados: v1.0 (inalterado)
 
-## Clubes fora do mapa
+## Resolvido
 
-Estes clubes estão na curadoria de 2027, mas **não aparecem no mapa** (`output/mapa_2027.html`) nem no GeoJSON (`output/clubes_2027.geojson`), porque o Wikidata não informa o estádio deles (propriedade `P115`, "estádio-sede"). Sem estádio não há coordenada.
+### Os 3 clubes sem estádio voltaram ao mapa
 
-| Clube | Série 2027 | QID no Wikidata | Motivo | Como resolver |
+O Wikidata não liga estes clubes a um estádio (falta a propriedade `P115`), mas os estádios existem no Wikidata com coordenadas. O vínculo foi feito na **camada de visualização** (`data/visualizacao/estadios_complementares.csv`, ver `docs/camada-visualizacao.md`), sem alterar o esquema congelado.
+
+| Clube | Série 2027 | Estádio usado | Coordenadas | Evidência do mando |
 |---|---|---|---|---|
-| Maringá FC | B | [Q110761985](https://www.wikidata.org/wiki/Q110761985) | Sem estádio-sede no Wikidata | Cadastrar o estádio no Wikidata (Willie Davids, que aparece como mandante na Série C 2026) ou definir o estádio na curadoria |
-| Floresta | C | [Q10282853](https://www.wikidata.org/wiki/Q10282853) | Sem estádio-sede no Wikidata | Idem, conferindo o estádio usado como mandante na Série C 2026 |
-| Goiatuba | C | [Q3109914](https://www.wikidata.org/wiki/Q3109914) | Sem estádio-sede no Wikidata | Idem (Divino Garcia Rosa aparece como mandante na Série D 2026) |
+| Maringá FC | B | Willie Davids ([Q5402185](https://www.wikidata.org/wiki/Q5402185)) | Wikidata `P625` | CBF: 13 jogos no Willie Davids no histórico da Série C 2026 |
+| Floresta | C | Presidente Vargas, Fortaleza ([Q10277413](https://www.wikidata.org/wiki/Q10277413)) | Wikidata `P625` | CBF: 9 jogos no Presidente Vargas e 4 no Domingão (Horizonte) na Série C 2026 |
+| Goiatuba | C | Divino Garcia Rosa ([Q10276875](https://www.wikidata.org/wiki/Q10276875)) | Wikidata `P625` | CBF: 10 jogos no Divino Garcia Rosa no histórico da Série D 2026 |
 
-Definir o estádio na curadoria exigiria uma coluna nova em `divisoes_<ano>.csv`, o que muda o esquema congelado (v1.0). **Não fazer sem aprovação.** A alternativa que não mexe no esquema é cadastrar o estádio no Wikidata e rodar a extração de novo.
+No mapa, o popup desses clubes avisa que o estádio vem da camada de visualização, e o GeoJSON marca `fonte_estadio = "camada de visualização"`.
 
-## Dados com dúvida
+### Nome de exibição
+
+`data/visualizacao/nomes_exibicao.csv` dá um nome curto aos 64 clubes de 2027 ("Vasco", "Atlético-MG", "Botafogo-SP", "Botafogo-PB"), usado nos rótulos e popups. Não há mais nomes repetidos. A grafia da CBF (`nome_cbf`) continua intacta nos dados.
+
+## Depende de confirmação externa
+
+| Item | O que falta | Como confirmar |
+|---|---|---|
+| Goiatuba x São José-RS (6º promovido da Série D 2026) | Dedução pela regra de desempate (melhor campanha) e pelo mando do jogo de volta | Tabela da Série C 2027 ou comunicado da CBF. Se for o São José, trocar a linha em `divisoes_2027.csv` |
+| Série D 2027 | Lista de participantes | Regulamento da Série D 2027 (CBF) |
+| Estádio do Floresta | O clube usou dois estádios em 2026 (Presidente Vargas e Domingão); adotado o mais frequente | Termo de Indicação de Estádio 2027 do clube ou tabela da Série C 2027 |
+| Estádios dos 3 clubes no Wikidata | Os itens dos clubes não têm `P115` | Cadastrar `P115` no Wikidata (edição pública, feita por uma conta do usuário). Depois disso, a extração normal passa a cobrir os 3, e a camada complementar deixa de ser usada |
+
+## Ainda em aberto (decisão do projeto)
 
 | Item | Situação |
 |---|---|
-| Goiatuba x São José-RS (6º promovido da Série D 2026) | Deduzido pela regra de desempate (melhor campanha) e pelo mando do jogo de volta. Confirmar com fonte explícita da CBF. Se o promovido for o São José, troca-se a linha em `divisoes_2027.csv`. |
-| Série D 2027 | Não existe ainda: os participantes saem dos estaduais e de critérios da CBF não publicados. |
-
-## Para a versão final do mapa
-
-| Pendência | Impacto |
-|---|---|
-| Nome de exibição dos clubes | O mapa usa `nome_cbf` ("ITUANO FC", "Vasco da Gama Saf") com a UF para distinguir os dois "Botafogo". Um nome curto padronizado exige uma coluna nova (mudança de esquema). |
-| Estádios compartilhados | Hoje os pontos são afastados ~8 px na tela, mantendo a coordenada real no GeoJSON. Validar se essa é a regra visual desejada. |
-| Formato do GeoJSON | As propriedades do GeoJSON em `output/` ainda não fazem parte do esquema congelado. Congelar antes de publicar ou de terceiros consumirem o arquivo. |
-| Publicação | O mapa ainda não está publicado (fase 3, GitHub Pages). |
-| Mapa de fundo | Usa os tiles públicos do OpenStreetMap, adequados para uso leve. Com tráfego alto, trocar por um provedor próprio. |
-| Capacidade e fundação | Faltam em 7 estádios e 4 clubes; o popup mostra "—". |
+| Nomes de exibição | Convenção do projeto, não de fonte externa. Revisar se algum nome deve mudar |
+| Estádios compartilhados | Pontos afastados ~8 px na tela (Maracanã e Serra Dourada); o GeoJSON mantém a coordenada real. Validar essa regra visual |
+| Formato do GeoJSON | As propriedades em `output/` não fazem parte do esquema congelado. Congelar antes de publicar |
+| Publicação | Fase 3 (GitHub Pages) |
+| Mapa de fundo | Tiles públicos do OpenStreetMap, adequados para uso leve |
+| Capacidade e fundação | Faltam em alguns estádios e clubes; o popup mostra "—" |

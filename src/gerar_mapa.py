@@ -7,8 +7,10 @@ Gera (em output/, não versionado):
     output/clubes_<temporada>.geojson   um ponto por clube pronto para o mapa (coordenadas do estádio)
     output/mapa_<temporada>.html        mapa Leaflet; o GeoJSON vai embutido, então abre direto no navegador
 
-Clubes sem estádio ou sem coordenadas ficam fora e são listados na saída
-(e registrados em docs/pendencias.md).
+Também lê a camada de visualização (data/visualizacao/, fora do esquema congelado;
+ver docs/camada-visualizacao.md): nomes de exibição e estádios complementares para
+clubes que o Wikidata não liga a um estádio. Clubes ainda sem estádio ou sem
+coordenadas ficam fora e são listados na saída (e em docs/pendencias.md).
 """
 
 from __future__ import annotations
@@ -20,14 +22,18 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PROCESSED = RAIZ / "data" / "processed"
+VISUALIZACAO = RAIZ / "data" / "visualizacao"
 OUTPUT = RAIZ / "output"
 
 LEAFLET = "1.9.4"
 CORES = {"A": "#1b7f3b", "B": "#1f5fbf", "C": "#d9822b", "D": "#8a4fbf"}
 
 
-def ler(nome: str) -> list[dict]:
-    with (PROCESSED / nome).open(encoding="utf-8", newline="") as f:
+def ler(nome: str, pasta: Path = PROCESSED) -> list[dict]:
+    caminho = pasta / nome
+    if not caminho.exists():
+        return []
+    with caminho.open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -35,10 +41,26 @@ def montar_geojson() -> tuple[dict, list[dict]]:
     clubes = ler("clubes.csv")
     estadios = {e["qid"]: e for e in ler("estadios.csv")}
     ligas = {l["serie"]: l for l in ler("ligas.csv")}
+    # Camada de visualização (docs/camada-visualizacao.md): fora do esquema congelado.
+    nomes = {r["cbf_id"]: r["nome_exibicao"] for r in ler("nomes_exibicao.csv", VISUALIZACAO)}
+    complementares = {r["cbf_id"]: r for r in ler("estadios_complementares.csv", VISUALIZACAO)}
+
+    ids = {c["cbf_id"] for c in clubes}
+    for cbf_id in sorted(set(nomes) | set(complementares)):
+        if cbf_id not in ids:
+            print(f"aviso: cbf_id {cbf_id} da camada de visualização não está em clubes.csv")
 
     features, fora = [], []
     for c in clubes:
         e = estadios.get(c["estadio_qid"])
+        fonte = "wikidata"
+        if e and c["cbf_id"] in complementares:
+            print(f"aviso: {c['nome_cbf']} já tem estádio no Wikidata; linha de estadios_complementares.csv ignorada")
+        if not e and c["cbf_id"] in complementares:
+            comp = complementares[c["cbf_id"]]
+            e = {"qid": comp["estadio_qid"], "nome": comp["estadio"], "latitude": comp["latitude"],
+                 "longitude": comp["longitude"], "capacidade": comp["capacidade"]}
+            fonte = "camada de visualização"
         if not e or not e["latitude"]:
             fora.append(c)
             continue
@@ -54,6 +76,7 @@ def montar_geojson() -> tuple[dict, list[dict]]:
                 "cbf_id": c["cbf_id"],
                 "nome": c["nome"],
                 "nome_cbf": c["nome_cbf"],
+                "nome_exibicao": nomes.get(c["cbf_id"]) or c["nome_cbf"],
                 "serie": c["serie"],
                 "liga": ligas.get(c["serie"], {}).get("nome", ""),
                 "temporada": c["temporada"],
@@ -64,9 +87,10 @@ def montar_geojson() -> tuple[dict, list[dict]]:
                 "estadio_qid": e["qid"],
                 "estadio": e["nome"],
                 "capacidade": int(e["capacidade"]) if e["capacidade"] else None,
+                "fonte_estadio": fonte,
             },
         })
-    features.sort(key=lambda f: (f["properties"]["serie"], f["properties"]["nome_cbf"].casefold()))
+    features.sort(key=lambda f: (f["properties"]["serie"], f["properties"]["nome_exibicao"].casefold()))
     temporada = clubes[0]["temporada"] if clubes else ""
     return {"type": "FeatureCollection", "name": f"clubes_{temporada}", "features": features}, fora
 
@@ -95,6 +119,7 @@ HTML = """<!doctype html>
   .popup td { padding: 1px 6px 1px 0; vertical-align: top; }
   .popup td:first-child { color: #666; }
   .popup .mov { font-weight: 600; }
+  .popup .nota { color: #8a5a00; font-size: 11px; }
 </style>
 </head>
 <body>
@@ -118,13 +143,13 @@ function popup(p) {
   const linhas = [
     ["Série", esc(p.serie)],
     ["Cidade", `${esc(p.cidade)} (${esc(p.uf)})`],
-    ["Estádio", esc(p.estadio)],
+    ["Estádio", esc(p.estadio) + (p.fonte_estadio !== "wikidata" ? ' <span class="nota">(camada de visualização: o Wikidata não liga o clube ao estádio)</span>' : "")],
     ["Capacidade", p.capacidade ? p.capacidade.toLocaleString("pt-BR") : "—"],
     ["Fundação", esc(p.fundacao) || "—"],
   ];
   if (p.movimento && p.movimento !== "permanece") linhas.unshift(["Em " + esc(p.temporada), `<span class="mov">${esc(p.movimento)}</span>`]);
   const wd = p.qid ? `<a href="https://www.wikidata.org/wiki/${esc(p.qid)}" target="_blank" rel="noopener">Wikidata</a>` : "";
-  return `<div class="popup"><h2>${esc(p.nome_cbf)}</h2><div class="oficial">${esc(p.nome)}</div>
+  return `<div class="popup"><h2>${esc(p.nome_exibicao)}</h2><div class="oficial">${esc(p.nome)}</div>
     <table>${linhas.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("")}</table>${wd}</div>`;
 }
 
@@ -143,7 +168,7 @@ DADOS.features.forEach(f => {
   const i = grupo.indexOf(f), n = grupo.length;
   const m = L.circleMarker([lat, lon], {
     radius: 7, color: "#222", weight: 1, fillColor: CORES[p.serie], fillOpacity: 0.9,
-  }).bindPopup(popup(p)).bindTooltip(`${esc(p.nome_cbf)} (${esc(p.uf)})`);
+  }).bindPopup(popup(p)).bindTooltip(esc(p.nome_exibicao));
   if (n > 1) {
     const ang = 2 * Math.PI * i / n;
     m.options.desloc = [Math.cos(ang) * 8, Math.sin(ang) * 8];
@@ -177,7 +202,7 @@ const titulo = L.control({ position: "topleft" });
 titulo.onAdd = () => {
   const d = L.DomUtil.create("div", "titulo");
   d.innerHTML = `<h1>Atlas do Futebol — ${esc(DADOS.features[0]?.properties.temporada)}</h1>
-    <p>${DADOS.features.length} clubes no mapa · ${FORA.length} pendentes sem estádio</p>`;
+    <p>${DADOS.features.length} clubes no mapa${FORA.length ? ` · ${FORA.length} pendentes sem estádio` : ""}</p>`;
   return d;
 };
 titulo.addTo(mapa);
